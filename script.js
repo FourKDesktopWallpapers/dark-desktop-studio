@@ -1,0 +1,22 @@
+const wallpapers=[{"title":"Geometric Monolith","description":"Architectural minimalism in deep black.","preview":"assets/previews/geometric-monolith.jpg","download":"downloads/01_Geometric_Monolith_A.png","filename":"01_Geometric_Monolith_A.png"},{"title":"Dark Geometric Architecture","description":"Bold geometry with a cinematic dark finish.","preview":"assets/previews/dark-geometric-architecture.jpg","download":"downloads/01_Geometric_Monolith_B.png","filename":"01_Geometric_Monolith_B.png"},{"title":"Liquid Gold on Obsidian","description":"Flowing gold detail against a deep obsidian field.","preview":"assets/previews/liquid-gold-obsidian.jpg","download":"downloads/02_Liquid_Gold_Obsidian_A.png","filename":"02_Liquid_Gold_Obsidian_A.png"},{"title":"OLED Ink Dispersion","description":"Atmospheric ink and smoke with restrained highlights.","preview":"assets/previews/oled-ink-dispersion.jpg","download":"downloads/09_OLED_Ink_Dispersion_A.png","filename":"09_OLED_Ink_Dispersion_A.png"},{"title":"Horizon Light Slits","description":"A quiet line of light across a near-black horizon.","preview":"assets/previews/horizon-light-slits.jpg","download":"downloads/15_Horizon_Light_Slits_A.png","filename":"15_Horizon_Light_Slits_A.png"}];
+const grid=document.getElementById("wallpaper-grid");
+const dialog=document.createElement("dialog");
+dialog.innerHTML='<img alt="Wallpaper preview"><button class="close-preview" type="button">Close preview</button>';
+document.body.appendChild(dialog);
+dialog.querySelector("button").addEventListener("click",()=>dialog.close());
+wallpapers.forEach((w)=>{
+ const card=document.createElement("article");card.className="wallpaper-card";
+ const img=document.createElement("img");img.src=w.preview;img.alt=w.title+" desktop wallpaper preview";img.loading="lazy";
+ const info=document.createElement("div");info.className="card-info";
+ const top=document.createElement("div");top.className="card-top";
+ const copy=document.createElement("div");const h=document.createElement("h3");h.textContent=w.title;
+ const p=document.createElement("p");p.textContent=w.description;copy.append(h,p);
+ const tag=document.createElement("span");tag.className="tag";tag.textContent="UHD · 16:9";
+ top.append(copy,tag);
+ const actions=document.createElement("div");actions.className="actions";
+ const dl=document.createElement("a");dl.className="download-btn";dl.href=w.download;dl.download="";dl.textContent="Download 4K PNG";
+ const preview=document.createElement("button");preview.className="preview-btn";preview.type="button";preview.textContent="Preview";
+ preview.addEventListener("click",()=>{dialog.querySelector("img").src=w.preview;dialog.querySelector("img").alt=w.title;dialog.showModal();});
+ actions.append(dl,preview);info.append(top,actions);card.append(img,info);grid.append(card);
+});
+document.getElementById("year").textContent=new Date().getFullYear();
