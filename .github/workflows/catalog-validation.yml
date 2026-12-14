@@ -1,27 +1,60 @@
-name: Catalog validation
+name: Catalog, raster assets and browser QA
 
 on:
   pull_request:
     paths:
       - "wallpapers.json"
       - "downloads/**"
-      - "assets/previews/**"
-      - "scripts/validate-catalog.mjs"
+      - "assets/**"
+      - "scripts/**"
+      - "script.js"
+      - "index.html"
+      - "styles.css"
       - ".github/workflows/catalog-validation.yml"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: wallpaper-assets-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  validate-catalog:
+  build-validate-qa:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout PR branch
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          persist-credentials: true
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Validate wallpaper catalog and image assets
+      - name: Install image and browser tooling
+        run: |
+          npm install --no-save sharp playwright
+          npx playwright install --with-deps chromium
+      - name: Render all 4K masters, previews and Pinterest creatives
+        run: node scripts/render-wallpapers.mjs
+      - name: Validate catalog and actual image dimensions
         run: node scripts/validate-catalog.mjs
+      - name: Run desktop and mobile browser QA
+        run: node scripts/qa-site.mjs
+      - name: Commit generated assets to PR branch
+        if: github.event_name == 'pull_request'
+        env:
+          PR_BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add wallpapers.json downloads/masters assets/previews/generated assets/pinterest
+          if git diff --cached --quiet; then
+            echo "Generated assets already up to date."
+          else
+            git commit -m "Generate 4K PNG masters and optimized previews"
+            git push origin "HEAD:${PR_BRANCH}"
+          fi

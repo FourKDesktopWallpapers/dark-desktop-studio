@@ -20,9 +20,9 @@
       "title": "Obsidian Aurora",
       "category": "Dark & OLED",
       "description": "A luminous emerald aurora sweeps across sculpted obsidian geometry.",
-      "preview": "downloads/premium-obsidian-aurora.svg",
-      "download": "downloads/premium-obsidian-aurora.svg",
-      "filename": "premium-obsidian-aurora.svg",
+      "preview": "assets/previews/generated/dds-001-obsidian-aurora.jpg",
+      "download": "downloads/masters/dds-001-obsidian-aurora.png",
+      "filename": "dds-001-obsidian-aurora.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -33,16 +33,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-obsidian-aurora.svg",
       "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/premium-obsidian-aurora.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-002",
       "title": "Liquid Gold — Obsidian Flow",
       "category": "Abstract",
       "description": "Molten gold ribbons flow across a deep black sculptural field.",
-      "preview": "downloads/premium-liquid-gold.svg",
-      "download": "downloads/premium-liquid-gold.svg",
-      "filename": "premium-liquid-gold.svg",
+      "preview": "assets/previews/generated/dds-002-liquid-gold-obsidian-flow.jpg",
+      "download": "downloads/masters/dds-002-liquid-gold-obsidian-flow.png",
+      "filename": "dds-002-liquid-gold-obsidian-flow.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -53,16 +56,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-liquid-gold.svg",
       "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/premium-liquid-gold.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-003",
       "title": "Emerald Monolith Hall",
       "category": "Architecture",
       "description": "A monumental architectural hall illuminated by emerald light.",
-      "preview": "downloads/premium-emerald-cathedral.svg",
-      "download": "downloads/premium-emerald-cathedral.svg",
-      "filename": "premium-emerald-cathedral.svg",
+      "preview": "assets/previews/generated/dds-003-emerald-monolith-hall.jpg",
+      "download": "downloads/masters/dds-003-emerald-monolith-hall.png",
+      "filename": "dds-003-emerald-monolith-hall.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -73,16 +79,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-emerald-cathedral.svg",
       "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/premium-emerald-cathedral.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-004",
       "title": "Teal Dreamwood",
       "category": "Nature",
       "description": "A dreamlike forest of luminous teal foliage and cascading light.",
-      "preview": "downloads/premium-teal-dreamwood.svg",
-      "download": "downloads/premium-teal-dreamwood.svg",
-      "filename": "premium-teal-dreamwood.svg",
+      "preview": "assets/previews/generated/dds-004-teal-dreamwood.jpg",
+      "download": "downloads/masters/dds-004-teal-dreamwood.png",
+      "filename": "dds-004-teal-dreamwood.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -93,16 +102,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-teal-dreamwood.svg",
       "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/premium-teal-dreamwood.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-005",
       "title": "Neon Rain District",
       "category": "Cyberpunk",
       "description": "A neon city skyline reflects violet light across a rain-slick waterfront.",
-      "preview": "downloads/premium-neon-rain.svg",
-      "download": "downloads/premium-neon-rain.svg",
-      "filename": "premium-neon-rain.svg",
+      "preview": "assets/previews/generated/dds-005-neon-rain-district.jpg",
+      "download": "downloads/masters/dds-005-neon-rain-district.png",
+      "filename": "dds-005-neon-rain-district.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -113,16 +125,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-neon-rain.svg",
       "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/premium-neon-rain.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-006",
       "title": "True-Black Geometric Monoliths",
       "category": "Dark & OLED",
       "description": "A monumental geometric sculpture with deep-black negative space.",
-      "preview": "downloads/06-true-black-geometric-monoliths.svg",
-      "download": "downloads/06-true-black-geometric-monoliths.svg",
-      "filename": "06-true-black-geometric-monoliths.svg",
+      "preview": "assets/previews/generated/dds-006-true-black-geometric-monoliths.jpg",
+      "download": "downloads/masters/dds-006-true-black-geometric-monoliths.png",
+      "filename": "dds-006-true-black-geometric-monoliths.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -133,16 +148,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/06-true-black-geometric-monoliths.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/06-true-black-geometric-monoliths.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-007",
       "title": "Liquid Gold on Obsidian — Vector Flow",
       "category": "Abstract",
       "description": "Molten gold ribbons sweep across a polished obsidian field.",
-      "preview": "downloads/07-liquid-gold-on-obsidian.svg",
-      "download": "downloads/07-liquid-gold-on-obsidian.svg",
-      "filename": "07-liquid-gold-on-obsidian.svg",
+      "preview": "assets/previews/generated/dds-007-liquid-gold-on-obsidian-vector-flow.jpg",
+      "download": "downloads/masters/dds-007-liquid-gold-on-obsidian-vector-flow.png",
+      "filename": "dds-007-liquid-gold-on-obsidian-vector-flow.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -153,16 +171,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/07-liquid-gold-on-obsidian.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/07-liquid-gold-on-obsidian.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-008",
       "title": "Bioluminescent Deep-Sea Abyss",
       "category": "Nature",
       "description": "Quiet bioluminescent organisms drift through a midnight ocean.",
-      "preview": "downloads/08-bioluminescent-deep-sea-abyss.svg",
-      "download": "downloads/08-bioluminescent-deep-sea-abyss.svg",
-      "filename": "08-bioluminescent-deep-sea-abyss.svg",
+      "preview": "assets/previews/generated/dds-008-bioluminescent-deep-sea-abyss.jpg",
+      "download": "downloads/masters/dds-008-bioluminescent-deep-sea-abyss.png",
+      "filename": "dds-008-bioluminescent-deep-sea-abyss.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -173,16 +194,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/08-bioluminescent-deep-sea-abyss.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/08-bioluminescent-deep-sea-abyss.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-009",
       "title": "Minimalist Neon Line-Art Topographies",
       "category": "Minimalist",
       "description": "Fine neon contour lines form a calm abstract terrain.",
-      "preview": "downloads/09-minimalist-neon-line-art-topographies.svg",
-      "download": "downloads/09-minimalist-neon-line-art-topographies.svg",
-      "filename": "09-minimalist-neon-line-art-topographies.svg",
+      "preview": "assets/previews/generated/dds-009-minimalist-neon-line-art-topographies.jpg",
+      "download": "downloads/masters/dds-009-minimalist-neon-line-art-topographies.png",
+      "filename": "dds-009-minimalist-neon-line-art-topographies.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -193,16 +217,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/09-minimalist-neon-line-art-topographies.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/09-minimalist-neon-line-art-topographies.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-010",
       "title": "Eclipse and Corona Solar Rings",
       "category": "Space",
       "description": "A dark solar eclipse framed by a luminous atmospheric corona.",
-      "preview": "downloads/10-eclipse-and-corona-solar-rings.svg",
-      "download": "downloads/10-eclipse-and-corona-solar-rings.svg",
-      "filename": "10-eclipse-and-corona-solar-rings.svg",
+      "preview": "assets/previews/generated/dds-010-eclipse-and-corona-solar-rings.jpg",
+      "download": "downloads/masters/dds-010-eclipse-and-corona-solar-rings.png",
+      "filename": "dds-010-eclipse-and-corona-solar-rings.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -213,16 +240,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/10-eclipse-and-corona-solar-rings.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/10-eclipse-and-corona-solar-rings.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-011",
       "title": "Matte Carbon Fiber and Titanium",
       "category": "Abstract",
       "description": "Layered carbon weave and brushed titanium highlights.",
-      "preview": "downloads/11-matte-carbon-fiber-and-titanium.svg",
-      "download": "downloads/11-matte-carbon-fiber-and-titanium.svg",
-      "filename": "11-matte-carbon-fiber-and-titanium.svg",
+      "preview": "assets/previews/generated/dds-011-matte-carbon-fiber-and-titanium.jpg",
+      "download": "downloads/masters/dds-011-matte-carbon-fiber-and-titanium.png",
+      "filename": "dds-011-matte-carbon-fiber-and-titanium.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -233,16 +263,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/11-matte-carbon-fiber-and-titanium.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/11-matte-carbon-fiber-and-titanium.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-012",
       "title": "Single-Stem Botanical in Darkness",
       "category": "Nature",
       "description": "A single elegant botanical stem against near-black green.",
-      "preview": "downloads/12-single-stem-botanical-in-darkness.svg",
-      "download": "downloads/12-single-stem-botanical-in-darkness.svg",
-      "filename": "12-single-stem-botanical-in-darkness.svg",
+      "preview": "assets/previews/generated/dds-012-single-stem-botanical-in-darkness.jpg",
+      "download": "downloads/masters/dds-012-single-stem-botanical-in-darkness.png",
+      "filename": "dds-012-single-stem-botanical-in-darkness.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -253,16 +286,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/12-single-stem-botanical-in-darkness.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/12-single-stem-botanical-in-darkness.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-013",
       "title": "Anodized Aluminum and Brushed Obsidian",
       "category": "Abstract",
       "description": "Sculptural anodized metal planes with precise edge lighting.",
-      "preview": "downloads/13-anodized-aluminum-and-brushed-obsidian.svg",
-      "download": "downloads/13-anodized-aluminum-and-brushed-obsidian.svg",
-      "filename": "13-anodized-aluminum-and-brushed-obsidian.svg",
+      "preview": "assets/previews/generated/dds-013-anodized-aluminum-and-brushed-obsidian.jpg",
+      "download": "downloads/masters/dds-013-anodized-aluminum-and-brushed-obsidian.png",
+      "filename": "dds-013-anodized-aluminum-and-brushed-obsidian.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -272,16 +308,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/13-anodized-aluminum-and-brushed-obsidian.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/13-anodized-aluminum-and-brushed-obsidian.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-014",
       "title": "OLED Ink-Drop Dispersion",
       "category": "Dark & OLED",
       "description": "Ink-like fluid plumes bloom in a black glass environment.",
-      "preview": "downloads/14-oled-ink-drop-dispersion.svg",
-      "download": "downloads/14-oled-ink-drop-dispersion.svg",
-      "filename": "14-oled-ink-drop-dispersion.svg",
+      "preview": "assets/previews/generated/dds-014-oled-ink-drop-dispersion.jpg",
+      "download": "downloads/masters/dds-014-oled-ink-drop-dispersion.png",
+      "filename": "dds-014-oled-ink-drop-dispersion.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -292,16 +331,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/14-oled-ink-drop-dispersion.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/14-oled-ink-drop-dispersion.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-015",
       "title": "Minimalist Laser-Etched Circuitry",
       "category": "Minimalist",
       "description": "A restrained network of etched lines and tiny signal points.",
-      "preview": "downloads/15-minimalist-laser-etched-circuitry.svg",
-      "download": "downloads/15-minimalist-laser-etched-circuitry.svg",
-      "filename": "15-minimalist-laser-etched-circuitry.svg",
+      "preview": "assets/previews/generated/dds-015-minimalist-laser-etched-circuitry.jpg",
+      "download": "downloads/masters/dds-015-minimalist-laser-etched-circuitry.png",
+      "filename": "dds-015-minimalist-laser-etched-circuitry.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -311,16 +353,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/15-minimalist-laser-etched-circuitry.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/15-minimalist-laser-etched-circuitry.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-016",
       "title": "Celestial Orbit Rings",
       "category": "Space",
       "description": "Planetary rings arc through a deep indigo star field.",
-      "preview": "downloads/16-celestial-orbit-rings.svg",
-      "download": "downloads/16-celestial-orbit-rings.svg",
-      "filename": "16-celestial-orbit-rings.svg",
+      "preview": "assets/previews/generated/dds-016-celestial-orbit-rings.jpg",
+      "download": "downloads/masters/dds-016-celestial-orbit-rings.png",
+      "filename": "dds-016-celestial-orbit-rings.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -331,16 +376,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/16-celestial-orbit-rings.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/16-celestial-orbit-rings.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-017",
       "title": "Violet Nebula Over a Dark Horizon",
       "category": "Space",
       "description": "A distant nebula glows softly above a quiet cosmic horizon.",
-      "preview": "downloads/17-violet-nebula-over-a-dark-horizon.svg",
-      "download": "downloads/17-violet-nebula-over-a-dark-horizon.svg",
-      "filename": "17-violet-nebula-over-a-dark-horizon.svg",
+      "preview": "assets/previews/generated/dds-017-violet-nebula-over-a-dark-horizon.jpg",
+      "download": "downloads/masters/dds-017-violet-nebula-over-a-dark-horizon.png",
+      "filename": "dds-017-violet-nebula-over-a-dark-horizon.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -350,16 +398,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/17-violet-nebula-over-a-dark-horizon.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/17-violet-nebula-over-a-dark-horizon.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-018",
       "title": "Saturn Silhouette and Dust",
       "category": "Space",
       "description": "A monumental ringed planet rendered in muted bronze light.",
-      "preview": "downloads/18-saturn-silhouette-and-dust.svg",
-      "download": "downloads/18-saturn-silhouette-and-dust.svg",
-      "filename": "18-saturn-silhouette-and-dust.svg",
+      "preview": "assets/previews/generated/dds-018-saturn-silhouette-and-dust.jpg",
+      "download": "downloads/masters/dds-018-saturn-silhouette-and-dust.png",
+      "filename": "dds-018-saturn-silhouette-and-dust.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -369,16 +420,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/18-saturn-silhouette-and-dust.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/18-saturn-silhouette-and-dust.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-019",
       "title": "Astronaut in Pitch-Black Orbit",
       "category": "Space",
       "description": "A tiny explorer floats in expansive black negative space.",
-      "preview": "downloads/19-astronaut-in-pitch-black-orbit.svg",
-      "download": "downloads/19-astronaut-in-pitch-black-orbit.svg",
-      "filename": "19-astronaut-in-pitch-black-orbit.svg",
+      "preview": "assets/previews/generated/dds-019-astronaut-in-pitch-black-orbit.jpg",
+      "download": "downloads/masters/dds-019-astronaut-in-pitch-black-orbit.png",
+      "filename": "dds-019-astronaut-in-pitch-black-orbit.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -388,16 +442,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/19-astronaut-in-pitch-black-orbit.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/19-astronaut-in-pitch-black-orbit.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-020",
       "title": "Aurora Over Glass Mirror Lake",
       "category": "Landscape",
       "description": "A ribbon of aurora reflects across a still alpine lake.",
-      "preview": "downloads/20-aurora-over-glass-mirror-lake.svg",
-      "download": "downloads/20-aurora-over-glass-mirror-lake.svg",
-      "filename": "20-aurora-over-glass-mirror-lake.svg",
+      "preview": "assets/previews/generated/dds-020-aurora-over-glass-mirror-lake.jpg",
+      "download": "downloads/masters/dds-020-aurora-over-glass-mirror-lake.png",
+      "filename": "dds-020-aurora-over-glass-mirror-lake.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -407,16 +464,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/20-aurora-over-glass-mirror-lake.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/20-aurora-over-glass-mirror-lake.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-021",
       "title": "Icelandic Black Sand and White Surf",
       "category": "Landscape",
       "description": "Graphic white surf curls over a volcanic black shoreline.",
-      "preview": "downloads/21-icelandic-black-sand-and-white-surf.svg",
-      "download": "downloads/21-icelandic-black-sand-and-white-surf.svg",
-      "filename": "21-icelandic-black-sand-and-white-surf.svg",
+      "preview": "assets/previews/generated/dds-021-icelandic-black-sand-and-white-surf.jpg",
+      "download": "downloads/masters/dds-021-icelandic-black-sand-and-white-surf.png",
+      "filename": "dds-021-icelandic-black-sand-and-white-surf.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -427,16 +487,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/21-icelandic-black-sand-and-white-surf.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/21-icelandic-black-sand-and-white-surf.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-022",
       "title": "Midnight Desert Star Trails",
       "category": "Landscape",
       "description": "Layered dunes sit beneath delicate circular star trails.",
-      "preview": "downloads/22-midnight-desert-star-trails.svg",
-      "download": "downloads/22-midnight-desert-star-trails.svg",
-      "filename": "22-midnight-desert-star-trails.svg",
+      "preview": "assets/previews/generated/dds-022-midnight-desert-star-trails.jpg",
+      "download": "downloads/masters/dds-022-midnight-desert-star-trails.png",
+      "filename": "dds-022-midnight-desert-star-trails.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -447,16 +510,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/22-midnight-desert-star-trails.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/22-midnight-desert-star-trails.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-023",
       "title": "Misty Nordic Fjord at Blue Hour",
       "category": "Landscape",
       "description": "A quiet fjord recedes into layered blue mountain silhouettes.",
-      "preview": "downloads/23-misty-nordic-fjord-at-blue-hour.svg",
-      "download": "downloads/23-misty-nordic-fjord-at-blue-hour.svg",
-      "filename": "23-misty-nordic-fjord-at-blue-hour.svg",
+      "preview": "assets/previews/generated/dds-023-misty-nordic-fjord-at-blue-hour.jpg",
+      "download": "downloads/masters/dds-023-misty-nordic-fjord-at-blue-hour.png",
+      "filename": "dds-023-misty-nordic-fjord-at-blue-hour.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -466,16 +532,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/23-misty-nordic-fjord-at-blue-hour.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/23-misty-nordic-fjord-at-blue-hour.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-024",
       "title": "Glacial River Braids from Above",
       "category": "Landscape",
       "description": "Glacial channels form intricate silver-blue ribbons.",
-      "preview": "downloads/24-glacial-river-braids-from-above.svg",
-      "download": "downloads/24-glacial-river-braids-from-above.svg",
-      "filename": "24-glacial-river-braids-from-above.svg",
+      "preview": "assets/previews/generated/dds-024-glacial-river-braids-from-above.jpg",
+      "download": "downloads/masters/dds-024-glacial-river-braids-from-above.png",
+      "filename": "dds-024-glacial-river-braids-from-above.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -485,16 +554,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/24-glacial-river-braids-from-above.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/24-glacial-river-braids-from-above.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-025",
       "title": "Minimal Snow Pine Under Moonlight",
       "category": "Landscape",
       "description": "A lone snow-covered pine anchors a pale winter night.",
-      "preview": "downloads/25-minimal-snow-pine-under-moonlight.svg",
-      "download": "downloads/25-minimal-snow-pine-under-moonlight.svg",
-      "filename": "25-minimal-snow-pine-under-moonlight.svg",
+      "preview": "assets/previews/generated/dds-025-minimal-snow-pine-under-moonlight.jpg",
+      "download": "downloads/masters/dds-025-minimal-snow-pine-under-moonlight.png",
+      "filename": "dds-025-minimal-snow-pine-under-moonlight.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -505,16 +577,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/25-minimal-snow-pine-under-moonlight.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/25-minimal-snow-pine-under-moonlight.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-026",
       "title": "Brutalist Concrete and Sunset Shafts",
       "category": "Architecture",
       "description": "Monumental concrete planes catch a narrow amber shaft of light.",
-      "preview": "downloads/26-brutalist-concrete-and-sunset-shafts.svg",
-      "download": "downloads/26-brutalist-concrete-and-sunset-shafts.svg",
-      "filename": "26-brutalist-concrete-and-sunset-shafts.svg",
+      "preview": "assets/previews/generated/dds-026-brutalist-concrete-and-sunset-shafts.jpg",
+      "download": "downloads/masters/dds-026-brutalist-concrete-and-sunset-shafts.png",
+      "filename": "dds-026-brutalist-concrete-and-sunset-shafts.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -524,16 +599,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/26-brutalist-concrete-and-sunset-shafts.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/26-brutalist-concrete-and-sunset-shafts.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-027",
       "title": "Minimalist Spiral Staircase",
       "category": "Architecture",
       "description": "A sculptural spiral staircase seen from a precise top-down angle.",
-      "preview": "downloads/27-minimalist-spiral-staircase.svg",
-      "download": "downloads/27-minimalist-spiral-staircase.svg",
-      "filename": "27-minimalist-spiral-staircase.svg",
+      "preview": "assets/previews/generated/dds-027-minimalist-spiral-staircase.jpg",
+      "download": "downloads/masters/dds-027-minimalist-spiral-staircase.png",
+      "filename": "dds-027-minimalist-spiral-staircase.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -543,16 +621,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/27-minimalist-spiral-staircase.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/27-minimalist-spiral-staircase.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-028",
       "title": "Travertine Arches and Gold Wiring",
       "category": "Architecture",
       "description": "Warm stone arches intersect with fine metallic inlays.",
-      "preview": "downloads/28-travertine-arches-and-gold-wiring.svg",
-      "download": "downloads/28-travertine-arches-and-gold-wiring.svg",
-      "filename": "28-travertine-arches-and-gold-wiring.svg",
+      "preview": "assets/previews/generated/dds-028-travertine-arches-and-gold-wiring.jpg",
+      "download": "downloads/masters/dds-028-travertine-arches-and-gold-wiring.png",
+      "filename": "dds-028-travertine-arches-and-gold-wiring.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -562,16 +643,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/28-travertine-arches-and-gold-wiring.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/28-travertine-arches-and-gold-wiring.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-029",
       "title": "Glass Atrium in Midnight Blue",
       "category": "Architecture",
       "description": "A modern glass atrium glows with quiet architectural light.",
-      "preview": "downloads/29-glass-atrium-in-midnight-blue.svg",
-      "download": "downloads/29-glass-atrium-in-midnight-blue.svg",
-      "filename": "29-glass-atrium-in-midnight-blue.svg",
+      "preview": "assets/previews/generated/dds-029-glass-atrium-in-midnight-blue.jpg",
+      "download": "downloads/masters/dds-029-glass-atrium-in-midnight-blue.png",
+      "filename": "dds-029-glass-atrium-in-midnight-blue.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -581,16 +665,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/29-glass-atrium-in-midnight-blue.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/29-glass-atrium-in-midnight-blue.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-030",
       "title": "Monolithic Desert Observatory",
       "category": "Architecture",
       "description": "A low observatory structure sits beneath a vast dusk sky.",
-      "preview": "downloads/30-monolithic-desert-observatory.svg",
-      "download": "downloads/30-monolithic-desert-observatory.svg",
-      "filename": "30-monolithic-desert-observatory.svg",
+      "preview": "assets/previews/generated/dds-030-monolithic-desert-observatory.jpg",
+      "download": "downloads/masters/dds-030-monolithic-desert-observatory.png",
+      "filename": "dds-030-monolithic-desert-observatory.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -600,16 +687,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/30-monolithic-desert-observatory.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/30-monolithic-desert-observatory.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-031",
       "title": "Cyber-Noir Rooftop Skyline",
       "category": "Cyberpunk",
       "description": "Layered neon towers rise through a rain-dark city atmosphere.",
-      "preview": "downloads/31-cyber-noir-rooftop-skyline.svg",
-      "download": "downloads/31-cyber-noir-rooftop-skyline.svg",
-      "filename": "31-cyber-noir-rooftop-skyline.svg",
+      "preview": "assets/previews/generated/dds-031-cyber-noir-rooftop-skyline.jpg",
+      "download": "downloads/masters/dds-031-cyber-noir-rooftop-skyline.png",
+      "filename": "dds-031-cyber-noir-rooftop-skyline.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -620,16 +710,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/31-cyber-noir-rooftop-skyline.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/31-cyber-noir-rooftop-skyline.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-032",
       "title": "Tokyo Midnight Light Trails",
       "category": "Cyberpunk",
       "description": "Abstracted city lights and wet-street reflections in deep blue.",
-      "preview": "downloads/32-tokyo-midnight-light-trails.svg",
-      "download": "downloads/32-tokyo-midnight-light-trails.svg",
-      "filename": "32-tokyo-midnight-light-trails.svg",
+      "preview": "assets/previews/generated/dds-032-tokyo-midnight-light-trails.jpg",
+      "download": "downloads/masters/dds-032-tokyo-midnight-light-trails.png",
+      "filename": "dds-032-tokyo-midnight-light-trails.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -640,16 +733,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/32-tokyo-midnight-light-trails.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/32-tokyo-midnight-light-trails.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-033",
       "title": "Holographic HUD and Telemetry Grid",
       "category": "Gaming",
       "description": "A refined futuristic interface grid with luminous data nodes.",
-      "preview": "downloads/33-holographic-hud-and-telemetry-grid.svg",
-      "download": "downloads/33-holographic-hud-and-telemetry-grid.svg",
-      "filename": "33-holographic-hud-and-telemetry-grid.svg",
+      "preview": "assets/previews/generated/dds-033-holographic-hud-and-telemetry-grid.jpg",
+      "download": "downloads/masters/dds-033-holographic-hud-and-telemetry-grid.png",
+      "filename": "dds-033-holographic-hud-and-telemetry-grid.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -659,16 +755,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/33-holographic-hud-and-telemetry-grid.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/33-holographic-hud-and-telemetry-grid.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-034",
       "title": "Hyperdrive Warp Tunnel",
       "category": "Gaming",
       "description": "Long luminous trails converge toward a distant vanishing point.",
-      "preview": "downloads/34-hyperdrive-warp-tunnel.svg",
-      "download": "downloads/34-hyperdrive-warp-tunnel.svg",
-      "filename": "34-hyperdrive-warp-tunnel.svg",
+      "preview": "assets/previews/generated/dds-034-hyperdrive-warp-tunnel.jpg",
+      "download": "downloads/masters/dds-034-hyperdrive-warp-tunnel.png",
+      "filename": "dds-034-hyperdrive-warp-tunnel.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -678,16 +777,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/34-hyperdrive-warp-tunnel.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/34-hyperdrive-warp-tunnel.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-035",
       "title": "Retro-Futurist Cassette Console",
       "category": "Gaming",
       "description": "A sculptural cassette deck with restrained electric accents.",
-      "preview": "downloads/35-retro-futurist-cassette-console.svg",
-      "download": "downloads/35-retro-futurist-cassette-console.svg",
-      "filename": "35-retro-futurist-cassette-console.svg",
+      "preview": "assets/previews/generated/dds-035-retro-futurist-cassette-console.jpg",
+      "download": "downloads/masters/dds-035-retro-futurist-cassette-console.png",
+      "filename": "dds-035-retro-futurist-cassette-console.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -697,16 +799,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/35-retro-futurist-cassette-console.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/35-retro-futurist-cassette-console.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-036",
       "title": "Zen Moss Garden After Rain",
       "category": "Nature",
       "description": "Soft moss forms and still water create a quiet green composition.",
-      "preview": "downloads/36-zen-moss-garden-after-rain.svg",
-      "download": "downloads/36-zen-moss-garden-after-rain.svg",
-      "filename": "36-zen-moss-garden-after-rain.svg",
+      "preview": "assets/previews/generated/dds-036-zen-moss-garden-after-rain.jpg",
+      "download": "downloads/masters/dds-036-zen-moss-garden-after-rain.png",
+      "filename": "dds-036-zen-moss-garden-after-rain.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -717,16 +822,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/36-zen-moss-garden-after-rain.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/36-zen-moss-garden-after-rain.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-037",
       "title": "Macro Fern in Emerald Shadow",
       "category": "Nature",
       "description": "A fern frond is abstracted into layered emerald silhouettes.",
-      "preview": "downloads/37-macro-fern-in-emerald-shadow.svg",
-      "download": "downloads/37-macro-fern-in-emerald-shadow.svg",
-      "filename": "37-macro-fern-in-emerald-shadow.svg",
+      "preview": "assets/previews/generated/dds-037-macro-fern-in-emerald-shadow.jpg",
+      "download": "downloads/masters/dds-037-macro-fern-in-emerald-shadow.png",
+      "filename": "dds-037-macro-fern-in-emerald-shadow.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -737,16 +845,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/37-macro-fern-in-emerald-shadow.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/37-macro-fern-in-emerald-shadow.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-038",
       "title": "Moonlit Bamboo and Red Accent",
       "category": "Nature",
       "description": "Bamboo silhouettes rise against a deep charcoal field.",
-      "preview": "downloads/38-moonlit-bamboo-and-red-accent.svg",
-      "download": "downloads/38-moonlit-bamboo-and-red-accent.svg",
-      "filename": "38-moonlit-bamboo-and-red-accent.svg",
+      "preview": "assets/previews/generated/dds-038-moonlit-bamboo-and-red-accent.jpg",
+      "download": "downloads/masters/dds-038-moonlit-bamboo-and-red-accent.png",
+      "filename": "dds-038-moonlit-bamboo-and-red-accent.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -756,16 +867,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/38-moonlit-bamboo-and-red-accent.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/38-moonlit-bamboo-and-red-accent.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-039",
       "title": "Desert Ochre and Long Shadows",
       "category": "Landscape",
       "description": "Sculpted dunes create a minimal pattern of warm shadow.",
-      "preview": "downloads/39-desert-ochre-and-long-shadows.svg",
-      "download": "downloads/39-desert-ochre-and-long-shadows.svg",
-      "filename": "39-desert-ochre-and-long-shadows.svg",
+      "preview": "assets/previews/generated/dds-039-desert-ochre-and-long-shadows.jpg",
+      "download": "downloads/masters/dds-039-desert-ochre-and-long-shadows.png",
+      "filename": "dds-039-desert-ochre-and-long-shadows.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -775,16 +889,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/39-desert-ochre-and-long-shadows.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/39-desert-ochre-and-long-shadows.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-040",
       "title": "Storm Cell Over Open Plains",
       "category": "Landscape",
       "description": "A dramatic storm front rolls over a flat distant horizon.",
-      "preview": "downloads/40-storm-cell-over-open-plains.svg",
-      "download": "downloads/40-storm-cell-over-open-plains.svg",
-      "filename": "40-storm-cell-over-open-plains.svg",
+      "preview": "assets/previews/generated/dds-040-storm-cell-over-open-plains.jpg",
+      "download": "downloads/masters/dds-040-storm-cell-over-open-plains.png",
+      "filename": "dds-040-storm-cell-over-open-plains.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -794,16 +911,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/40-storm-cell-over-open-plains.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/40-storm-cell-over-open-plains.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-041",
       "title": "Bauhaus Matte Spheres",
       "category": "Minimalist",
       "description": "A precise arrangement of matte spheres and geometric planes.",
-      "preview": "downloads/41-bauhaus-matte-spheres.svg",
-      "download": "downloads/41-bauhaus-matte-spheres.svg",
-      "filename": "41-bauhaus-matte-spheres.svg",
+      "preview": "assets/previews/generated/dds-041-bauhaus-matte-spheres.jpg",
+      "download": "downloads/masters/dds-041-bauhaus-matte-spheres.png",
+      "filename": "dds-041-bauhaus-matte-spheres.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -813,16 +933,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/41-bauhaus-matte-spheres.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/41-bauhaus-matte-spheres.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-042",
       "title": "Catppuccin Night Gradient",
       "category": "Minimalist",
       "description": "A soft developer-inspired night palette with calm layered forms.",
-      "preview": "downloads/42-catppuccin-night-gradient.svg",
-      "download": "downloads/42-catppuccin-night-gradient.svg",
-      "filename": "42-catppuccin-night-gradient.svg",
+      "preview": "assets/previews/generated/dds-042-catppuccin-night-gradient.jpg",
+      "download": "downloads/masters/dds-042-catppuccin-night-gradient.png",
+      "filename": "dds-042-catppuccin-night-gradient.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -832,16 +955,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/42-catppuccin-night-gradient.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/42-catppuccin-night-gradient.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-043",
       "title": "Iridescent Chrome Liquid Drops",
       "category": "Abstract",
       "description": "Reflective liquid-metal forms catch cool spectral highlights.",
-      "preview": "downloads/43-iridescent-chrome-liquid-drops.svg",
-      "download": "downloads/43-iridescent-chrome-liquid-drops.svg",
-      "filename": "43-iridescent-chrome-liquid-drops.svg",
+      "preview": "assets/previews/generated/dds-043-iridescent-chrome-liquid-drops.jpg",
+      "download": "downloads/masters/dds-043-iridescent-chrome-liquid-drops.png",
+      "filename": "dds-043-iridescent-chrome-liquid-drops.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -851,16 +977,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/43-iridescent-chrome-liquid-drops.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/43-iridescent-chrome-liquid-drops.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-044",
       "title": "Frosted Dichroic Glass Ribbons",
       "category": "Abstract",
       "description": "Translucent glass ribbons overlap in subtle spectral gradients.",
-      "preview": "downloads/44-frosted-dichroic-glass-ribbons.svg",
-      "download": "downloads/44-frosted-dichroic-glass-ribbons.svg",
-      "filename": "44-frosted-dichroic-glass-ribbons.svg",
+      "preview": "assets/previews/generated/dds-044-frosted-dichroic-glass-ribbons.jpg",
+      "download": "downloads/masters/dds-044-frosted-dichroic-glass-ribbons.png",
+      "filename": "dds-044-frosted-dichroic-glass-ribbons.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -870,16 +999,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/44-frosted-dichroic-glass-ribbons.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/44-frosted-dichroic-glass-ribbons.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-045",
       "title": "Jade and Amber Subsurface Blocks",
       "category": "Abstract",
       "description": "Translucent jade forms meet warm amber light.",
-      "preview": "downloads/45-jade-and-amber-subsurface-blocks.svg",
-      "download": "downloads/45-jade-and-amber-subsurface-blocks.svg",
-      "filename": "45-jade-and-amber-subsurface-blocks.svg",
+      "preview": "assets/previews/generated/dds-045-jade-and-amber-subsurface-blocks.jpg",
+      "download": "downloads/masters/dds-045-jade-and-amber-subsurface-blocks.png",
+      "filename": "dds-045-jade-and-amber-subsurface-blocks.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -890,16 +1022,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/45-jade-and-amber-subsurface-blocks.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/45-jade-and-amber-subsurface-blocks.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-046",
       "title": "Acoustic Waveform in Black",
       "category": "Minimalist",
       "description": "A clean audio waveform floats in a near-black field.",
-      "preview": "downloads/46-acoustic-waveform-in-black.svg",
-      "download": "downloads/46-acoustic-waveform-in-black.svg",
-      "filename": "46-acoustic-waveform-in-black.svg",
+      "preview": "assets/previews/generated/dds-046-acoustic-waveform-in-black.jpg",
+      "download": "downloads/masters/dds-046-acoustic-waveform-in-black.png",
+      "filename": "dds-046-acoustic-waveform-in-black.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -909,16 +1044,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/46-acoustic-waveform-in-black.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/46-acoustic-waveform-in-black.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-047",
       "title": "Dark Fantasy Cathedral Silhouette",
       "category": "Fantasy",
       "description": "A distant gothic cathedral rises through a dramatic dusk haze.",
-      "preview": "downloads/47-dark-fantasy-cathedral-silhouette.svg",
-      "download": "downloads/47-dark-fantasy-cathedral-silhouette.svg",
-      "filename": "47-dark-fantasy-cathedral-silhouette.svg",
+      "preview": "assets/previews/generated/dds-047-dark-fantasy-cathedral-silhouette.jpg",
+      "download": "downloads/masters/dds-047-dark-fantasy-cathedral-silhouette.png",
+      "filename": "dds-047-dark-fantasy-cathedral-silhouette.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -928,16 +1066,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/47-dark-fantasy-cathedral-silhouette.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/47-dark-fantasy-cathedral-silhouette.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-048",
       "title": "Floating Islands and Waterfall Ruins",
       "category": "Fantasy",
       "description": "Floating stone islands connect through luminous waterfalls.",
-      "preview": "downloads/48-floating-islands-and-waterfall-ruins.svg",
-      "download": "downloads/48-floating-islands-and-waterfall-ruins.svg",
-      "filename": "48-floating-islands-and-waterfall-ruins.svg",
+      "preview": "assets/previews/generated/dds-048-floating-islands-and-waterfall-ruins.jpg",
+      "download": "downloads/masters/dds-048-floating-islands-and-waterfall-ruins.png",
+      "filename": "dds-048-floating-islands-and-waterfall-ruins.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -947,16 +1088,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/48-floating-islands-and-waterfall-ruins.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/48-floating-islands-and-waterfall-ruins.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-049",
       "title": "Painterly Anime Sky Clouds",
       "category": "Fantasy",
       "description": "Layered stylized cloud bands glow above a distant horizon.",
-      "preview": "downloads/49-painterly-anime-sky-clouds.svg",
-      "download": "downloads/49-painterly-anime-sky-clouds.svg",
-      "filename": "49-painterly-anime-sky-clouds.svg",
+      "preview": "assets/previews/generated/dds-049-painterly-anime-sky-clouds.jpg",
+      "download": "downloads/masters/dds-049-painterly-anime-sky-clouds.png",
+      "filename": "dds-049-painterly-anime-sky-clouds.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -966,16 +1110,19 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/49-painterly-anime-sky-clouds.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/49-painterly-anime-sky-clouds.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     },
     {
       "id": "dds-050",
       "title": "Surreal Lunar Garden",
       "category": "Fantasy",
       "description": "An impossible garden grows beneath a quiet oversized moon.",
-      "preview": "downloads/50-surreal-lunar-garden.svg",
-      "download": "downloads/50-surreal-lunar-garden.svg",
-      "filename": "50-surreal-lunar-garden.svg",
+      "preview": "assets/previews/generated/dds-050-surreal-lunar-garden.jpg",
+      "download": "downloads/masters/dds-050-surreal-lunar-garden.png",
+      "filename": "dds-050-surreal-lunar-garden.png",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
@@ -985,7 +1132,10 @@
       ],
       "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/50-surreal-lunar-garden.svg",
       "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/50-surreal-lunar-garden.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     }
   ]
 }
