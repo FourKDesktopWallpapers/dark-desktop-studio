@@ -3,7 +3,7 @@
 A responsive 4K desktop-wallpaper gallery built with static HTML, CSS, vanilla JavaScript and a JSON catalog. No paid backend or build service is required.
 
 ## Wallpaper formats
-The public catalog contains 50 original 3840×2160 SVG vector wallpapers. SVG artwork is resolution-independent and each file includes explicit 4K dimensions. Five earlier PNG masters remain in repository history and storage but are not listed for public download because their original source/licence records were not available for verification.
+The public catalog contains 50 original 3840×2160 SVG vector wallpapers across 10 populated categories. SVG artwork is resolution-independent and each file includes explicit 4K dimensions. Five earlier PNG masters remain in repository history and storage but are not listed for public download because their original source/licence records were not available for verification.
 
 ## Add a wallpaper
 1. Create an original or properly licensed 3840×2160 master (PNG or SVG).
