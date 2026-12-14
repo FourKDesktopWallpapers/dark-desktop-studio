@@ -1,46 +1,20 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090b0e">
-<meta name="description" content="Explore a curated set of dark, minimalist 4K desktop wallpaper concepts.">
-<title>Dark Desktop Studio — 4K Wallpaper Concepts</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0d"><meta name="description" content="Discover carefully curated premium 4K desktop wallpapers across dark, abstract, nature, space and more.">
+<title>Dark Desktop Studio — Premium 4K Wallpapers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="topbar">
-  <a class="brand" href="#"><span class="brand-mark">D</span><span>DARK DESKTOP<span class="brand-sub">STUDIO / CONCEPT SERIES</span></span></a>
-  <a class="nav-link" href="#collection">Explore collection <span aria-hidden="true">↘</span></a>
-</header>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">D</span><span>DARK DESKTOP<span class="brand-sub">STUDIO / PREMIUM WALLPAPERS</span></span></a><nav><a href="#wallpapers">Wallpapers</a><a href="#categories">Categories</a><a href="#about">About</a></nav><a class="top-cta" href="#wallpapers">Explore collection ↗</a></header>
 <main>
-  <section class="hero">
-    <div class="eyebrow"><span class="dot"></span> CURATED DARK WALLPAPER CONCEPTS</div>
-    <h1>Make space<br>for <em>focus.</em></h1>
-    <p class="hero-copy">A small collection of dark, high-contrast desktop backgrounds — built around clean geometry, subtle light and atmospheric detail.</p>
-    <a class="primary-btn" href="#collection">Explore the collection <span>↓</span></a>
-    <div class="hero-note">5 DESIGNS &nbsp;·&nbsp; 3840 × 2160 UHD &nbsp;·&nbsp; 16:9</div>
-  </section>
-  <section class="collection" id="collection">
-    <div class="section-heading">
-      <div><div class="eyebrow">THE FIRST EDITION</div><h2>Dark by design.</h2></div>
-      <p>Choose a concept to preview or save the full-resolution PNG.</p>
-    </div>
-    <div id="wallpaper-grid" class="wallpaper-grid"></div>
-  </section>
-  <section class="about">
-    <div class="eyebrow">A NOTE ON THIS COLLECTION</div>
-    <h2>Concepts first.<br><em>Quality always.</em></h2>
-    <p>These are early visual concepts prepared for audience validation. The UHD files were resized from smaller generated source images; they are not AI super-resolution masters. Please review image-generation platform terms and usage rights before commercial redistribution.</p>
-  </section>
-</main>
-<footer>
-  <span>© <span id="year"></span> Dark Desktop Studio — concept collection</span>
-  <span>Made for calm, considered desktops.</span>
-</footer>
-<script src="script.js"></script>
-</body>
-</html>
+<section class="hero"><div class="hero-glow"></div><div class="hero-content"><div class="eyebrow"><i></i> CURATED DESKTOP ART · 4K COLLECTION</div><h1>Make your desktop<br><em>extraordinary.</em></h1><p>Thoughtfully crafted wallpapers for focused workspaces, bold setups and beautiful screens.</p><div class="hero-actions"><a class="primary-btn" href="#wallpapers">Explore wallpapers <span>↓</span></a><span class="hero-meta">16:9 · UHD COLLECTION</span></div></div><div class="hero-art" aria-hidden="true"><div class="orb"></div><div class="mountain m1"></div><div class="mountain m2"></div></div></section>
+<section class="catalog" id="wallpapers"><div class="section-head"><div><div class="eyebrow">THE COLLECTION</div><h2>Find your <em>wallpaper.</em></h2><p id="collection-count">Loading collection…</p></div><div class="tools"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search wallpapers…" aria-label="Search wallpapers"></label><select id="sort" aria-label="Sort wallpapers"><option value="newest">Newest first</option><option value="az">Name A–Z</option></select></div></div>
+<div class="category-row" id="categories" aria-label="Wallpaper categories"></div><div id="wallpaper-grid" class="wallpaper-grid" aria-live="polite"></div><div class="load-wrap"><button id="load-more" class="load-more" hidden>Load more wallpapers ↓</button></div><p id="empty-state" class="empty" hidden>No wallpapers found. Try another search or category.</p></section>
+<section class="about" id="about"><div><div class="eyebrow">BUILT TO GROW</div><h2>More art.<br><em>More possibilities.</em></h2></div><p>The collection is managed through a simple catalog. New wallpapers can be added in batches with their category, preview and full-resolution download file—without redesigning the website. Every design should be original, carefully reviewed and clearly labelled with its real resolution.</p></section>
+</main><footer><span>© <span id="year"></span> Dark Desktop Studio</span><span>Curated for considered desktops.</span></footer>
+<dialog id="preview-dialog"><button class="dialog-close" aria-label="Close preview">×</button><img id="dialog-image" alt=""><div class="dialog-caption" id="dialog-caption"></div></dialog>
+<script src="script.js"></script></body></html>
