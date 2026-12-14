@@ -12,89 +12,980 @@
     "Minimalist",
     "Cyberpunk",
     "Gaming",
-    "Photography",
     "Fantasy"
   ],
   "wallpapers": [
     {
       "id": "dds-001",
-      "title": "Geometric Monolith A",
-      "category": "Dark & OLED",
-      "description": "Architectural minimalism in deep black.",
-      "preview": "assets/previews/geometric-monolith.jpg",
-      "download": "downloads/01_Geometric_Monolith_A.png",
-      "filename": "01_Geometric_Monolith_A.png",
+      "title": "Lunar Basalt Pillars",
+      "category": "Landscape",
+      "description": "Basalt columns emerge beneath a quiet moonlit sky.",
+      "preview": "downloads/01-lunar-basalt-pillars.svg",
+      "download": "downloads/01-lunar-basalt-pillars.svg",
+      "filename": "01-lunar-basalt-pillars.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
-        "oled",
-        "geometric",
-        "dark"
-      ]
+        "basalt",
+        "moon",
+        "coast",
+        "minimal"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/01-lunar-basalt-pillars.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
       "id": "dds-002",
-      "title": "Geometric Monolith B",
+      "title": "Amber Glass Sculpture",
+      "category": "Abstract",
+      "description": "A translucent amber sculpture catches a narrow beam of light.",
+      "preview": "downloads/02-amber-glass-sculpture.svg",
+      "download": "downloads/02-amber-glass-sculpture.svg",
+      "filename": "02-amber-glass-sculpture.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "amber",
+        "glass",
+        "sculpture",
+        "luxury"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/02-amber-glass-sculpture.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-003",
+      "title": "Arctic Aurora Fjord",
+      "category": "Landscape",
+      "description": "A luminous green aurora arches over a deep arctic fjord.",
+      "preview": "downloads/03-arctic-aurora-fjord.svg",
+      "download": "downloads/03-arctic-aurora-fjord.svg",
+      "filename": "03-arctic-aurora-fjord.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "arctic",
+        "aurora",
+        "fjord",
+        "night"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/03-arctic-aurora-fjord.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-004",
+      "title": "Redline Kinetic Geometry",
+      "category": "Abstract",
+      "description": "Angular crimson geometry cuts through a graphite field.",
+      "preview": "downloads/04-redline-kinetic-geometry.svg",
+      "download": "downloads/04-redline-kinetic-geometry.svg",
+      "filename": "04-redline-kinetic-geometry.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "red",
+        "geometry",
+        "kinetic",
+        "dark"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/04-redline-kinetic-geometry.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-005",
+      "title": "Obsidian Wave Architecture",
+      "category": "Architecture",
+      "description": "A monumental wave-like architectural form in polished black.",
+      "preview": "downloads/05-obsidian-wave-architecture.svg",
+      "download": "downloads/05-obsidian-wave-architecture.svg",
+      "filename": "05-obsidian-wave-architecture.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "obsidian",
+        "architecture",
+        "wave",
+        "black"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/05-obsidian-wave-architecture.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-006",
+      "title": "True-Black Geometric Monoliths",
       "category": "Dark & OLED",
-      "description": "Bold geometry with a cinematic dark finish.",
-      "preview": "assets/previews/dark-geometric-architecture.jpg",
-      "download": "downloads/01_Geometric_Monolith_B.png",
-      "filename": "01_Geometric_Monolith_B.png",
+      "description": "A monumental geometric sculpture with deep-black negative space.",
+      "preview": "downloads/06-true-black-geometric-monoliths.svg",
+      "download": "downloads/06-true-black-geometric-monoliths.svg",
+      "filename": "06-true-black-geometric-monoliths.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
         "oled",
-        "architecture",
-        "dark"
-      ]
+        "black",
+        "geometric",
+        "minimal"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/06-true-black-geometric-monoliths.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
-      "id": "dds-003",
-      "title": "Liquid Gold on Obsidian",
+      "id": "dds-007",
+      "title": "Liquid Gold on Obsidian — Vector Flow",
       "category": "Abstract",
-      "description": "Flowing gold detail against a deep obsidian field.",
-      "preview": "assets/previews/liquid-gold-obsidian.jpg",
-      "download": "downloads/02_Liquid_Gold_Obsidian_A.png",
-      "filename": "02_Liquid_Gold_Obsidian_A.png",
+      "description": "Molten gold ribbons sweep across a polished obsidian field.",
+      "preview": "downloads/07-liquid-gold-on-obsidian.svg",
+      "download": "downloads/07-liquid-gold-on-obsidian.svg",
+      "filename": "07-liquid-gold-on-obsidian.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
         "gold",
         "luxury",
-        "abstract"
-      ]
+        "abstract",
+        "oled"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/07-liquid-gold-on-obsidian.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
-      "id": "dds-004",
-      "title": "OLED Ink Dispersion",
+      "id": "dds-008",
+      "title": "Bioluminescent Deep-Sea Abyss",
+      "category": "Nature",
+      "description": "Quiet bioluminescent organisms drift through a midnight ocean.",
+      "preview": "downloads/08-bioluminescent-deep-sea-abyss.svg",
+      "download": "downloads/08-bioluminescent-deep-sea-abyss.svg",
+      "filename": "08-bioluminescent-deep-sea-abyss.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "deep sea",
+        "bioluminescent",
+        "blue",
+        "nature"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/08-bioluminescent-deep-sea-abyss.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-009",
+      "title": "Minimalist Neon Line-Art Topographies",
+      "category": "Minimalist",
+      "description": "Fine neon contour lines form a calm abstract terrain.",
+      "preview": "downloads/09-minimalist-neon-line-art-topographies.svg",
+      "download": "downloads/09-minimalist-neon-line-art-topographies.svg",
+      "filename": "09-minimalist-neon-line-art-topographies.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "neon",
+        "contour",
+        "minimal",
+        "topography"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/09-minimalist-neon-line-art-topographies.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-010",
+      "title": "Eclipse and Corona Solar Rings",
+      "category": "Space",
+      "description": "A dark solar eclipse framed by a luminous atmospheric corona.",
+      "preview": "downloads/10-eclipse-and-corona-solar-rings.svg",
+      "download": "downloads/10-eclipse-and-corona-solar-rings.svg",
+      "filename": "10-eclipse-and-corona-solar-rings.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "eclipse",
+        "solar",
+        "space",
+        "orange"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/10-eclipse-and-corona-solar-rings.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-011",
+      "title": "Matte Carbon Fiber and Titanium",
+      "category": "Abstract",
+      "description": "Layered carbon weave and brushed titanium highlights.",
+      "preview": "downloads/11-matte-carbon-fiber-and-titanium.svg",
+      "download": "downloads/11-matte-carbon-fiber-and-titanium.svg",
+      "filename": "11-matte-carbon-fiber-and-titanium.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "carbon",
+        "fiber",
+        "titanium",
+        "texture"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/11-matte-carbon-fiber-and-titanium.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-012",
+      "title": "Single-Stem Botanical in Darkness",
+      "category": "Nature",
+      "description": "A single elegant botanical stem against near-black green.",
+      "preview": "downloads/12-single-stem-botanical-in-darkness.svg",
+      "download": "downloads/12-single-stem-botanical-in-darkness.svg",
+      "filename": "12-single-stem-botanical-in-darkness.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "botanical",
+        "flower",
+        "black",
+        "macro"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/12-single-stem-botanical-in-darkness.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-013",
+      "title": "Anodized Aluminum and Brushed Obsidian",
+      "category": "Abstract",
+      "description": "Sculptural anodized metal planes with precise edge lighting.",
+      "preview": "downloads/13-anodized-aluminum-and-brushed-obsidian.svg",
+      "download": "downloads/13-anodized-aluminum-and-brushed-obsidian.svg",
+      "filename": "13-anodized-aluminum-and-brushed-obsidian.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "metal",
+        "obsidian",
+        "industrial"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/13-anodized-aluminum-and-brushed-obsidian.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-014",
+      "title": "OLED Ink-Drop Dispersion",
       "category": "Dark & OLED",
-      "description": "Atmospheric ink and smoke with restrained highlights.",
-      "preview": "assets/previews/oled-ink-dispersion.jpg",
-      "download": "downloads/09_OLED_Ink_Dispersion_A.png",
-      "filename": "09_OLED_Ink_Dispersion_A.png",
+      "description": "Ink-like fluid plumes bloom in a black glass environment.",
+      "preview": "downloads/14-oled-ink-drop-dispersion.svg",
+      "download": "downloads/14-oled-ink-drop-dispersion.svg",
+      "filename": "14-oled-ink-drop-dispersion.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
         "ink",
+        "smoke",
         "oled",
-        "smoke"
-      ]
+        "fluid"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/14-oled-ink-drop-dispersion.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
-      "id": "dds-005",
-      "title": "Horizon Light Slits",
+      "id": "dds-015",
+      "title": "Minimalist Laser-Etched Circuitry",
       "category": "Minimalist",
-      "description": "A quiet line of light across a near-black horizon.",
-      "preview": "assets/previews/horizon-light-slits.jpg",
-      "download": "downloads/15_Horizon_Light_Slits_A.png",
-      "filename": "15_Horizon_Light_Slits_A.png",
+      "description": "A restrained network of etched lines and tiny signal points.",
+      "preview": "downloads/15-minimalist-laser-etched-circuitry.svg",
+      "download": "downloads/15-minimalist-laser-etched-circuitry.svg",
+      "filename": "15-minimalist-laser-etched-circuitry.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
-        "minimal",
-        "horizon",
+        "circuit",
+        "technology",
+        "minimal"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/15-minimalist-laser-etched-circuitry.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-016",
+      "title": "Celestial Orbit Rings",
+      "category": "Space",
+      "description": "Planetary rings arc through a deep indigo star field.",
+      "preview": "downloads/16-celestial-orbit-rings.svg",
+      "download": "downloads/16-celestial-orbit-rings.svg",
+      "filename": "16-celestial-orbit-rings.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "planet",
+        "orbit",
+        "stars",
+        "space"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/16-celestial-orbit-rings.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-017",
+      "title": "Violet Nebula Over a Dark Horizon",
+      "category": "Space",
+      "description": "A distant nebula glows softly above a quiet cosmic horizon.",
+      "preview": "downloads/17-violet-nebula-over-a-dark-horizon.svg",
+      "download": "downloads/17-violet-nebula-over-a-dark-horizon.svg",
+      "filename": "17-violet-nebula-over-a-dark-horizon.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "nebula",
+        "violet",
+        "galaxy"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/17-violet-nebula-over-a-dark-horizon.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-018",
+      "title": "Saturn Silhouette and Dust",
+      "category": "Space",
+      "description": "A monumental ringed planet rendered in muted bronze light.",
+      "preview": "downloads/18-saturn-silhouette-and-dust.svg",
+      "download": "downloads/18-saturn-silhouette-and-dust.svg",
+      "filename": "18-saturn-silhouette-and-dust.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "saturn",
+        "planet",
+        "cosmos"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/18-saturn-silhouette-and-dust.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-019",
+      "title": "Astronaut in Pitch-Black Orbit",
+      "category": "Space",
+      "description": "A tiny explorer floats in expansive black negative space.",
+      "preview": "downloads/19-astronaut-in-pitch-black-orbit.svg",
+      "download": "downloads/19-astronaut-in-pitch-black-orbit.svg",
+      "filename": "19-astronaut-in-pitch-black-orbit.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "astronaut",
+        "orbit",
+        "space"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/19-astronaut-in-pitch-black-orbit.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-020",
+      "title": "Aurora Over Glass Mirror Lake",
+      "category": "Landscape",
+      "description": "A ribbon of aurora reflects across a still alpine lake.",
+      "preview": "downloads/20-aurora-over-glass-mirror-lake.svg",
+      "download": "downloads/20-aurora-over-glass-mirror-lake.svg",
+      "filename": "20-aurora-over-glass-mirror-lake.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "aurora",
+        "lake",
+        "northern lights"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/20-aurora-over-glass-mirror-lake.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-021",
+      "title": "Icelandic Black Sand and White Surf",
+      "category": "Landscape",
+      "description": "Graphic white surf curls over a volcanic black shoreline.",
+      "preview": "downloads/21-icelandic-black-sand-and-white-surf.svg",
+      "download": "downloads/21-icelandic-black-sand-and-white-surf.svg",
+      "filename": "21-icelandic-black-sand-and-white-surf.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "iceland",
+        "coast",
+        "sea",
+        "black sand"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/21-icelandic-black-sand-and-white-surf.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-022",
+      "title": "Midnight Desert Star Trails",
+      "category": "Landscape",
+      "description": "Layered dunes sit beneath delicate circular star trails.",
+      "preview": "downloads/22-midnight-desert-star-trails.svg",
+      "download": "downloads/22-midnight-desert-star-trails.svg",
+      "filename": "22-midnight-desert-star-trails.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "desert",
+        "stars",
+        "night",
+        "landscape"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/22-midnight-desert-star-trails.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-023",
+      "title": "Misty Nordic Fjord at Blue Hour",
+      "category": "Landscape",
+      "description": "A quiet fjord recedes into layered blue mountain silhouettes.",
+      "preview": "downloads/23-misty-nordic-fjord-at-blue-hour.svg",
+      "download": "downloads/23-misty-nordic-fjord-at-blue-hour.svg",
+      "filename": "23-misty-nordic-fjord-at-blue-hour.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "fjord",
+        "nordic",
+        "mist"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/23-misty-nordic-fjord-at-blue-hour.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-024",
+      "title": "Glacial River Braids from Above",
+      "category": "Landscape",
+      "description": "Glacial channels form intricate silver-blue ribbons.",
+      "preview": "downloads/24-glacial-river-braids-from-above.svg",
+      "download": "downloads/24-glacial-river-braids-from-above.svg",
+      "filename": "24-glacial-river-braids-from-above.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "glacier",
+        "aerial",
+        "river"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/24-glacial-river-braids-from-above.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-025",
+      "title": "Minimal Snow Pine Under Moonlight",
+      "category": "Landscape",
+      "description": "A lone snow-covered pine anchors a pale winter night.",
+      "preview": "downloads/25-minimal-snow-pine-under-moonlight.svg",
+      "download": "downloads/25-minimal-snow-pine-under-moonlight.svg",
+      "filename": "25-minimal-snow-pine-under-moonlight.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "snow",
+        "pine",
+        "winter",
+        "minimal"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/25-minimal-snow-pine-under-moonlight.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-026",
+      "title": "Brutalist Concrete and Sunset Shafts",
+      "category": "Architecture",
+      "description": "Monumental concrete planes catch a narrow amber shaft of light.",
+      "preview": "downloads/26-brutalist-concrete-and-sunset-shafts.svg",
+      "download": "downloads/26-brutalist-concrete-and-sunset-shafts.svg",
+      "filename": "26-brutalist-concrete-and-sunset-shafts.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "brutalist",
+        "architecture",
+        "concrete"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/26-brutalist-concrete-and-sunset-shafts.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-027",
+      "title": "Minimalist Spiral Staircase",
+      "category": "Architecture",
+      "description": "A sculptural spiral staircase seen from a precise top-down angle.",
+      "preview": "downloads/27-minimalist-spiral-staircase.svg",
+      "download": "downloads/27-minimalist-spiral-staircase.svg",
+      "filename": "27-minimalist-spiral-staircase.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "staircase",
+        "architecture",
+        "geometry"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/27-minimalist-spiral-staircase.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-028",
+      "title": "Travertine Arches and Gold Wiring",
+      "category": "Architecture",
+      "description": "Warm stone arches intersect with fine metallic inlays.",
+      "preview": "downloads/28-travertine-arches-and-gold-wiring.svg",
+      "download": "downloads/28-travertine-arches-and-gold-wiring.svg",
+      "filename": "28-travertine-arches-and-gold-wiring.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "travertine",
+        "arches",
+        "luxury"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/28-travertine-arches-and-gold-wiring.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-029",
+      "title": "Glass Atrium in Midnight Blue",
+      "category": "Architecture",
+      "description": "A modern glass atrium glows with quiet architectural light.",
+      "preview": "downloads/29-glass-atrium-in-midnight-blue.svg",
+      "download": "downloads/29-glass-atrium-in-midnight-blue.svg",
+      "filename": "29-glass-atrium-in-midnight-blue.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "glass",
+        "atrium",
+        "modern"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/29-glass-atrium-in-midnight-blue.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-030",
+      "title": "Monolithic Desert Observatory",
+      "category": "Architecture",
+      "description": "A low observatory structure sits beneath a vast dusk sky.",
+      "preview": "downloads/30-monolithic-desert-observatory.svg",
+      "download": "downloads/30-monolithic-desert-observatory.svg",
+      "filename": "30-monolithic-desert-observatory.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "observatory",
+        "desert",
+        "architecture"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/30-monolithic-desert-observatory.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-031",
+      "title": "Cyber-Noir Rooftop Skyline",
+      "category": "Cyberpunk",
+      "description": "Layered neon towers rise through a rain-dark city atmosphere.",
+      "preview": "downloads/31-cyber-noir-rooftop-skyline.svg",
+      "download": "downloads/31-cyber-noir-rooftop-skyline.svg",
+      "filename": "31-cyber-noir-rooftop-skyline.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "cyberpunk",
+        "city",
+        "neon",
+        "rain"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/31-cyber-noir-rooftop-skyline.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-032",
+      "title": "Tokyo Midnight Light Trails",
+      "category": "Cyberpunk",
+      "description": "Abstracted city lights and wet-street reflections in deep blue.",
+      "preview": "downloads/32-tokyo-midnight-light-trails.svg",
+      "download": "downloads/32-tokyo-midnight-light-trails.svg",
+      "filename": "32-tokyo-midnight-light-trails.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "tokyo",
+        "night",
+        "city",
+        "lights"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/32-tokyo-midnight-light-trails.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-033",
+      "title": "Holographic HUD and Telemetry Grid",
+      "category": "Gaming",
+      "description": "A refined futuristic interface grid with luminous data nodes.",
+      "preview": "downloads/33-holographic-hud-and-telemetry-grid.svg",
+      "download": "downloads/33-holographic-hud-and-telemetry-grid.svg",
+      "filename": "33-holographic-hud-and-telemetry-grid.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "hud",
+        "technology",
+        "gaming"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/33-holographic-hud-and-telemetry-grid.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-034",
+      "title": "Hyperdrive Warp Tunnel",
+      "category": "Gaming",
+      "description": "Long luminous trails converge toward a distant vanishing point.",
+      "preview": "downloads/34-hyperdrive-warp-tunnel.svg",
+      "download": "downloads/34-hyperdrive-warp-tunnel.svg",
+      "filename": "34-hyperdrive-warp-tunnel.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "warp",
+        "sci-fi",
+        "light trails"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/34-hyperdrive-warp-tunnel.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-035",
+      "title": "Retro-Futurist Cassette Console",
+      "category": "Gaming",
+      "description": "A sculptural cassette deck with restrained electric accents.",
+      "preview": "downloads/35-retro-futurist-cassette-console.svg",
+      "download": "downloads/35-retro-futurist-cassette-console.svg",
+      "filename": "35-retro-futurist-cassette-console.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "retro",
+        "cassette",
+        "futurism"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/35-retro-futurist-cassette-console.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-036",
+      "title": "Zen Moss Garden After Rain",
+      "category": "Nature",
+      "description": "Soft moss forms and still water create a quiet green composition.",
+      "preview": "downloads/36-zen-moss-garden-after-rain.svg",
+      "download": "downloads/36-zen-moss-garden-after-rain.svg",
+      "filename": "36-zen-moss-garden-after-rain.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "moss",
+        "zen",
+        "garden",
+        "nature"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/36-zen-moss-garden-after-rain.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-037",
+      "title": "Macro Fern in Emerald Shadow",
+      "category": "Nature",
+      "description": "A fern frond is abstracted into layered emerald silhouettes.",
+      "preview": "downloads/37-macro-fern-in-emerald-shadow.svg",
+      "download": "downloads/37-macro-fern-in-emerald-shadow.svg",
+      "filename": "37-macro-fern-in-emerald-shadow.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "fern",
+        "macro",
+        "green",
+        "botanical"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/37-macro-fern-in-emerald-shadow.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-038",
+      "title": "Moonlit Bamboo and Red Accent",
+      "category": "Nature",
+      "description": "Bamboo silhouettes rise against a deep charcoal field.",
+      "preview": "downloads/38-moonlit-bamboo-and-red-accent.svg",
+      "download": "downloads/38-moonlit-bamboo-and-red-accent.svg",
+      "filename": "38-moonlit-bamboo-and-red-accent.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "bamboo",
+        "moonlight",
+        "red"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/38-moonlit-bamboo-and-red-accent.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-039",
+      "title": "Desert Ochre and Long Shadows",
+      "category": "Landscape",
+      "description": "Sculpted dunes create a minimal pattern of warm shadow.",
+      "preview": "downloads/39-desert-ochre-and-long-shadows.svg",
+      "download": "downloads/39-desert-ochre-and-long-shadows.svg",
+      "filename": "39-desert-ochre-and-long-shadows.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "desert",
+        "ochre",
+        "dunes"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/39-desert-ochre-and-long-shadows.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-040",
+      "title": "Storm Cell Over Open Plains",
+      "category": "Landscape",
+      "description": "A dramatic storm front rolls over a flat distant horizon.",
+      "preview": "downloads/40-storm-cell-over-open-plains.svg",
+      "download": "downloads/40-storm-cell-over-open-plains.svg",
+      "filename": "40-storm-cell-over-open-plains.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "storm",
+        "clouds",
+        "plains"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/40-storm-cell-over-open-plains.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-041",
+      "title": "Bauhaus Matte Spheres",
+      "category": "Minimalist",
+      "description": "A precise arrangement of matte spheres and geometric planes.",
+      "preview": "downloads/41-bauhaus-matte-spheres.svg",
+      "download": "downloads/41-bauhaus-matte-spheres.svg",
+      "filename": "41-bauhaus-matte-spheres.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "bauhaus",
+        "geometry",
+        "matte"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/41-bauhaus-matte-spheres.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-042",
+      "title": "Catppuccin Night Gradient",
+      "category": "Minimalist",
+      "description": "A soft developer-inspired night palette with calm layered forms.",
+      "preview": "downloads/42-catppuccin-night-gradient.svg",
+      "download": "downloads/42-catppuccin-night-gradient.svg",
+      "filename": "42-catppuccin-night-gradient.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "catppuccin",
+        "gradient",
         "dark"
-      ]
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/42-catppuccin-night-gradient.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-043",
+      "title": "Iridescent Chrome Liquid Drops",
+      "category": "Abstract",
+      "description": "Reflective liquid-metal forms catch cool spectral highlights.",
+      "preview": "downloads/43-iridescent-chrome-liquid-drops.svg",
+      "download": "downloads/43-iridescent-chrome-liquid-drops.svg",
+      "filename": "43-iridescent-chrome-liquid-drops.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "chrome",
+        "liquid",
+        "iridescent"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/43-iridescent-chrome-liquid-drops.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-044",
+      "title": "Frosted Dichroic Glass Ribbons",
+      "category": "Abstract",
+      "description": "Translucent glass ribbons overlap in subtle spectral gradients.",
+      "preview": "downloads/44-frosted-dichroic-glass-ribbons.svg",
+      "download": "downloads/44-frosted-dichroic-glass-ribbons.svg",
+      "filename": "44-frosted-dichroic-glass-ribbons.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "glass",
+        "ribbon",
+        "abstract"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/44-frosted-dichroic-glass-ribbons.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-045",
+      "title": "Jade and Amber Subsurface Blocks",
+      "category": "Abstract",
+      "description": "Translucent jade forms meet warm amber light.",
+      "preview": "downloads/45-jade-and-amber-subsurface-blocks.svg",
+      "download": "downloads/45-jade-and-amber-subsurface-blocks.svg",
+      "filename": "45-jade-and-amber-subsurface-blocks.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "jade",
+        "amber",
+        "3d",
+        "abstract"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/45-jade-and-amber-subsurface-blocks.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-046",
+      "title": "Acoustic Waveform in Black",
+      "category": "Minimalist",
+      "description": "A clean audio waveform floats in a near-black field.",
+      "preview": "downloads/46-acoustic-waveform-in-black.svg",
+      "download": "downloads/46-acoustic-waveform-in-black.svg",
+      "filename": "46-acoustic-waveform-in-black.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "waveform",
+        "audio",
+        "minimal"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/46-acoustic-waveform-in-black.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-047",
+      "title": "Dark Fantasy Cathedral Silhouette",
+      "category": "Fantasy",
+      "description": "A distant gothic cathedral rises through a dramatic dusk haze.",
+      "preview": "downloads/47-dark-fantasy-cathedral-silhouette.svg",
+      "download": "downloads/47-dark-fantasy-cathedral-silhouette.svg",
+      "filename": "47-dark-fantasy-cathedral-silhouette.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "gothic",
+        "fantasy",
+        "cathedral"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/47-dark-fantasy-cathedral-silhouette.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-048",
+      "title": "Floating Islands and Waterfall Ruins",
+      "category": "Fantasy",
+      "description": "Floating stone islands connect through luminous waterfalls.",
+      "preview": "downloads/48-floating-islands-and-waterfall-ruins.svg",
+      "download": "downloads/48-floating-islands-and-waterfall-ruins.svg",
+      "filename": "48-floating-islands-and-waterfall-ruins.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "fantasy",
+        "islands",
+        "waterfall"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/48-floating-islands-and-waterfall-ruins.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-049",
+      "title": "Painterly Anime Sky Clouds",
+      "category": "Fantasy",
+      "description": "Layered stylized cloud bands glow above a distant horizon.",
+      "preview": "downloads/49-painterly-anime-sky-clouds.svg",
+      "download": "downloads/49-painterly-anime-sky-clouds.svg",
+      "filename": "49-painterly-anime-sky-clouds.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "anime",
+        "sky",
+        "clouds"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/49-painterly-anime-sky-clouds.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-050",
+      "title": "Surreal Lunar Garden",
+      "category": "Fantasy",
+      "description": "An impossible garden grows beneath a quiet oversized moon.",
+      "preview": "downloads/50-surreal-lunar-garden.svg",
+      "download": "downloads/50-surreal-lunar-garden.svg",
+      "filename": "50-surreal-lunar-garden.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "surreal",
+        "moon",
+        "garden"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/50-surreal-lunar-garden.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     }
   ]
 }
