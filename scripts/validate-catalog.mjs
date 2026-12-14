@@ -28,9 +28,30 @@ function svgSize(file) {
   return width && height ? { width: +width, height: +height } : null;
 }
 
+function jpegSize(file) {
+  const data = fs.readFileSync(file);
+  if (data.length < 4 || data[0] !== 0xff || data[1] !== 0xd8) return null;
+  let offset = 2;
+  while (offset + 9 < data.length) {
+    if (data[offset] !== 0xff) { offset++; continue; }
+    const marker = data[offset + 1];
+    offset += 2;
+    if (marker === 0xd8 || marker === 0xd9 || (marker >= 0xd0 && marker <= 0xd7)) continue;
+    if (offset + 2 > data.length) break;
+    const length = data.readUInt16BE(offset);
+    if (length < 2 || offset + length > data.length) break;
+    if ([0xc0,0xc1,0xc2,0xc3,0xc5,0xc6,0xc7,0xc9,0xca,0xcb,0xcd,0xce,0xcf].includes(marker)) {
+      return { height: data.readUInt16BE(offset + 3), width: data.readUInt16BE(offset + 5) };
+    }
+    offset += length;
+  }
+  return null;
+}
+
 function imageSize(file) {
   const extension = path.extname(file).toLowerCase();
   if (extension === ".png") return pngSize(file);
+  if (extension === ".jpg" || extension === ".jpeg") return jpegSize(file);
   if (extension === ".svg") return svgSize(file);
   return null;
 }
