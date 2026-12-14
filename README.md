@@ -25,3 +25,7 @@ The Phase 2 tracker recommends testing 10 sample designs before scaling to 200. 
 
 ## Official brand
 The public brand name is **FourK Desktop Wallpapers**. Repository ownership and website metadata use the FourK Desktop Wallpapers account identity.
+
+
+## Official brand
+The public brand name is **FourK Desktop Wallpapers**. Repository ownership and website metadata use the FourK Desktop Wallpapers account identity.
