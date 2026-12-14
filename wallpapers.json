@@ -17,102 +17,102 @@
   "wallpapers": [
     {
       "id": "dds-001",
-      "title": "Lunar Basalt Pillars",
-      "category": "Landscape",
-      "description": "Basalt columns emerge beneath a quiet moonlit sky.",
-      "preview": "downloads/01-lunar-basalt-pillars.svg",
-      "download": "downloads/01-lunar-basalt-pillars.svg",
-      "filename": "01-lunar-basalt-pillars.svg",
-      "resolution": "3840x2160",
-      "aspect": "16:9",
-      "tags": [
-        "basalt",
-        "moon",
-        "coast",
-        "minimal"
-      ],
-      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/01-lunar-basalt-pillars.svg",
-      "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
-    },
-    {
-      "id": "dds-002",
-      "title": "Amber Glass Sculpture",
-      "category": "Abstract",
-      "description": "A translucent amber sculpture catches a narrow beam of light.",
-      "preview": "downloads/02-amber-glass-sculpture.svg",
-      "download": "downloads/02-amber-glass-sculpture.svg",
-      "filename": "02-amber-glass-sculpture.svg",
-      "resolution": "3840x2160",
-      "aspect": "16:9",
-      "tags": [
-        "amber",
-        "glass",
-        "sculpture",
-        "luxury"
-      ],
-      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/02-amber-glass-sculpture.svg",
-      "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
-    },
-    {
-      "id": "dds-003",
-      "title": "Arctic Aurora Fjord",
-      "category": "Landscape",
-      "description": "A luminous green aurora arches over a deep arctic fjord.",
-      "preview": "downloads/03-arctic-aurora-fjord.svg",
-      "download": "downloads/03-arctic-aurora-fjord.svg",
-      "filename": "03-arctic-aurora-fjord.svg",
-      "resolution": "3840x2160",
-      "aspect": "16:9",
-      "tags": [
-        "arctic",
-        "aurora",
-        "fjord",
-        "night"
-      ],
-      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/03-arctic-aurora-fjord.svg",
-      "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
-    },
-    {
-      "id": "dds-004",
-      "title": "Redline Kinetic Geometry",
-      "category": "Abstract",
-      "description": "Angular crimson geometry cuts through a graphite field.",
-      "preview": "downloads/04-redline-kinetic-geometry.svg",
-      "download": "downloads/04-redline-kinetic-geometry.svg",
-      "filename": "04-redline-kinetic-geometry.svg",
-      "resolution": "3840x2160",
-      "aspect": "16:9",
-      "tags": [
-        "red",
-        "geometry",
-        "kinetic",
-        "dark"
-      ],
-      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/04-redline-kinetic-geometry.svg",
-      "creator": "FourK Desktop Wallpapers — original project vector artwork",
-      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
-    },
-    {
-      "id": "dds-005",
-      "title": "Obsidian Wave Architecture",
-      "category": "Architecture",
-      "description": "A monumental wave-like architectural form in polished black.",
-      "preview": "downloads/05-obsidian-wave-architecture.svg",
-      "download": "downloads/05-obsidian-wave-architecture.svg",
-      "filename": "05-obsidian-wave-architecture.svg",
+      "title": "Obsidian Aurora",
+      "category": "Dark & OLED",
+      "description": "A luminous emerald aurora sweeps across sculpted obsidian geometry.",
+      "preview": "downloads/premium-obsidian-aurora.svg",
+      "download": "downloads/premium-obsidian-aurora.svg",
+      "filename": "premium-obsidian-aurora.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
         "obsidian",
-        "architecture",
-        "wave",
-        "black"
+        "aurora",
+        "emerald",
+        "oled"
       ],
-      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/05-obsidian-wave-architecture.svg",
-      "creator": "FourK Desktop Wallpapers — original project vector artwork",
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-obsidian-aurora.svg",
+      "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-002",
+      "title": "Liquid Gold — Obsidian Flow",
+      "category": "Abstract",
+      "description": "Molten gold ribbons flow across a deep black sculptural field.",
+      "preview": "downloads/premium-liquid-gold.svg",
+      "download": "downloads/premium-liquid-gold.svg",
+      "filename": "premium-liquid-gold.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "gold",
+        "obsidian",
+        "abstract",
+        "luxury"
+      ],
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-liquid-gold.svg",
+      "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-003",
+      "title": "Emerald Monolith Hall",
+      "category": "Architecture",
+      "description": "A monumental architectural hall illuminated by emerald light.",
+      "preview": "downloads/premium-emerald-cathedral.svg",
+      "download": "downloads/premium-emerald-cathedral.svg",
+      "filename": "premium-emerald-cathedral.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "architecture",
+        "emerald",
+        "monolith",
+        "minimal"
+      ],
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-emerald-cathedral.svg",
+      "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-004",
+      "title": "Teal Dreamwood",
+      "category": "Nature",
+      "description": "A dreamlike forest of luminous teal foliage and cascading light.",
+      "preview": "downloads/premium-teal-dreamwood.svg",
+      "download": "downloads/premium-teal-dreamwood.svg",
+      "filename": "premium-teal-dreamwood.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "forest",
+        "teal",
+        "nature",
+        "dreamlike"
+      ],
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-teal-dreamwood.svg",
+      "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
+    },
+    {
+      "id": "dds-005",
+      "title": "Neon Rain District",
+      "category": "Cyberpunk",
+      "description": "A neon city skyline reflects violet light across a rain-slick waterfront.",
+      "preview": "downloads/premium-neon-rain.svg",
+      "download": "downloads/premium-neon-rain.svg",
+      "filename": "premium-neon-rain.svg",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "city",
+        "violet"
+      ],
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/premium-neon-rain.svg",
+      "creator": "FourK Desktop Wallpapers — original AI-assisted vector artwork",
       "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
