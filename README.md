@@ -1,4 +1,4 @@
-# Dark Desktop Studio
+# FourK Desktop Wallpapers
 
 A responsive 4K desktop-wallpaper gallery built with static HTML, CSS, vanilla JavaScript and a JSON catalog. No paid backend or build service is required.
 
@@ -21,3 +21,7 @@ The dependency-free validator checks JSON structure, required fields, unique IDs
 
 ## Research discipline
 The Phase 2 tracker recommends testing 10 sample designs before scaling to 200. Demand and competition scores remain hypotheses until direct Google Trends and Pinterest signals are captured. Workshop catalogue counts are supply proxies, not sales.
+
+
+## Official brand
+The public brand name is **FourK Desktop Wallpapers**. Repository ownership and website metadata use the FourK Desktop Wallpapers account identity.

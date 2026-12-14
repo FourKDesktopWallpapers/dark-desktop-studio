@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://amolzinjurke5449-eng.github.io/dark-desktop-studio/sitemap.xml
+Sitemap: https://fourkdesktopwallpapers.github.io/dark-desktop-studio/sitemap.xml

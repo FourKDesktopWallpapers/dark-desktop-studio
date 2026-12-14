@@ -1,4 +1,4 @@
-# Pinterest organic launch pack — Dark Desktop Studio
+# Pinterest organic launch pack — FourK Desktop Wallpapers
 
 ## Positioning
 Original dark, OLED-friendly and design-led 4K desktop wallpapers. Use accurate labels: 3840×2160, 16:9, vector SVG where applicable. Do not describe vector artwork as real photography.
@@ -11,7 +11,7 @@ Original dark, OLED-friendly and design-led 4K desktop wallpapers. Use accurate 
 5. **OLED Ink-Drop Dispersion** — “Deep blacks, subtle detail.” OLED suitability is an aesthetic description, not a power-saving guarantee.
 
 ## Reusable description
-Explore original 4K desktop wallpaper artwork from Dark Desktop Studio. Browse, preview and download the full-resolution file. Personal desktop use only; please do not redistribute or resell.
+Explore original 4K desktop wallpaper artwork from FourK Desktop Wallpapers. Browse, preview and download the full-resolution file. Personal desktop use only; please do not redistribute or resell.
 
 ## Hashtags
 #4KWallpaper #DesktopWallpaper #OLEDWallpaper #DarkAesthetic #MinimalistDesktop
