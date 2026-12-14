@@ -9,6 +9,18 @@ const warnings = [];
 function fail(message) { errors.push(message); }
 function warn(message) { warnings.push(message); }
 
+function readPngDimensions(filePath) {
+  const header = Buffer.alloc(24);
+  const fd = fs.openSync(filePath, "r");
+  try {
+    if (fs.readSync(fd, header, 0, header.length, 0) < header.length) return null;
+  } finally {
+    fs.closeSync(fd);
+  }
+  if (header.toString("hex", 0, 8) !== "89504e470d0a1a0a" || header.toString("ascii", 12, 16) !== "IHDR") return null;
+  return { width: header.readUInt32BE(16), height: header.readUInt32BE(20) };
+}
+
 function existsInsideRepo(relativePath, label, id) {
   if (typeof relativePath !== "string" || !relativePath.trim()) {
     fail(`[${id}] Missing ${label} path.`);
@@ -86,6 +98,16 @@ if (!Array.isArray(catalog.wallpapers)) {
 
     existsInsideRepo(wallpaper?.preview, "preview", id);
     existsInsideRepo(wallpaper?.download, "download", id);
+    if (typeof wallpaper?.download === "string") {
+      const masterPath = path.resolve(root, wallpaper.download);
+      if (masterPath.startsWith(root + path.sep) && fs.existsSync(masterPath) && fs.statSync(masterPath).isFile()) {
+        const dimensions = readPngDimensions(masterPath);
+        if (!dimensions) fail(`[${id}] Master image must be a valid PNG file.`);
+        else if (wallpaper?.resolution && `${dimensions.width}x${dimensions.height}` !== wallpaper.resolution) {
+          fail(`[${id}] Declared resolution ${wallpaper.resolution} does not match actual PNG dimensions ${dimensions.width}x${dimensions.height}.`);
+        }
+      }
+    }
 
     if (!wallpaper?.sourceUrl || !wallpaper?.creator || !wallpaper?.license) {
       warn(`[${id}] Asset provenance is incomplete; verify source URL, creator and exact licence before publication.`);
