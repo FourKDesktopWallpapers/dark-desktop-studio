@@ -10,16 +10,16 @@ if (!Array.isArray(catalog.wallpapers) || catalog.wallpapers.length !== 50) {
 }
 const slug = value => value.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const exists = p => fs.existsSync(path.join(root, p));
-const output = async (source, destination, format) => {
+const output = async (source, destination, format, width, height) => {
   const target = path.join(root, destination);
   fs.mkdirSync(path.dirname(target), { recursive: true });
-  let pipeline = sharp(path.join(root, source), { density: 96 }).resize(3840, 2160, { fit: "fill" });
+  let pipeline = sharp(path.join(root, source), { density: 96 }).resize(width, height, { fit: "fill" });
   if (format === "png") pipeline = pipeline.png({ compressionLevel: 9, adaptiveFiltering: true });
   else pipeline = pipeline.jpeg({ quality: 86, mozjpeg: true, progressive: true });
   await pipeline.toFile(target);
   const meta = await sharp(target).metadata();
-  if (format === "png" && (meta.width !== 3840 || meta.height !== 2160)) {
-    throw new Error("Incorrect 4K dimensions for " + destination + ": " + meta.width + "x" + meta.height);
+  if (meta.width !== width || meta.height !== height) {
+    throw new Error("Incorrect dimensions for " + destination + ": " + meta.width + "x" + meta.height);
   }
 };
 for (const item of catalog.wallpapers) {
@@ -30,8 +30,8 @@ for (const item of catalog.wallpapers) {
   const name = item.id + "-" + slug(item.title);
   const master = "downloads/masters/" + name + ".png";
   const preview = "assets/previews/generated/" + name + ".jpg";
-  await output(source, master, "png");
-  await output(source, preview, "jpg");
+  await output(source, master, "png", 3840, 2160);
+  await output(source, preview, "jpg", 1600, 900);
   item.sourceVector = source;
   item.download = master;
   item.preview = preview;
