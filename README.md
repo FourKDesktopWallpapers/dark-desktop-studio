@@ -18,6 +18,6 @@ Never claim a resolution that has not been checked. Keep the source URL, creator
 
 ## Catalog validation
 
-The dependency-free validator checks JSON structure, required fields, unique IDs/titles, declared categories, resolution format, safe repository-relative paths and the existence of every preview/master file.
+The dependency-free validator checks JSON structure, required fields, unique IDs/titles, declared categories, resolution format, safe repository-relative paths, the existence of every preview/master file, and the actual PNG dimensions of each master against its declared resolution.
 
 Current editorial target: 50 reviewed wallpapers. The validator reports the real count and warns when the target has not yet been reached; it never fabricates placeholder entries.
