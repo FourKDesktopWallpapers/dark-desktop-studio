@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "collection": "Dark Desktop Studio",
+  "categories": [
+    "All",
+    "Dark & OLED",
+    "Abstract",
+    "Nature",
+    "Landscape",
+    "Space",
+    "Architecture",
+    "Minimalist",
+    "Cyberpunk",
+    "Gaming",
+    "Photography",
+    "Fantasy"
+  ],
+  "wallpapers": [
+    {
+      "id": "dds-001",
+      "title": "Geometric Monolith A",
+      "category": "Dark & OLED",
+      "description": "Architectural minimalism in deep black.",
+      "preview": "assets/previews/geometric-monolith.jpg",
+      "download": "downloads/01_Geometric_Monolith_A.png",
+      "filename": "01_Geometric_Monolith_A.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "oled",
+        "geometric",
+        "dark"
+      ]
+    },
+    {
+      "id": "dds-002",
+      "title": "Geometric Monolith B",
+      "category": "Dark & OLED",
+      "description": "Bold geometry with a cinematic dark finish.",
+      "preview": "assets/previews/dark-geometric-architecture.jpg",
+      "download": "downloads/01_Geometric_Monolith_B.png",
+      "filename": "01_Geometric_Monolith_B.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "oled",
+        "architecture",
+        "dark"
+      ]
+    },
+    {
+      "id": "dds-003",
+      "title": "Liquid Gold on Obsidian",
+      "category": "Abstract",
+      "description": "Flowing gold detail against a deep obsidian field.",
+      "preview": "assets/previews/liquid-gold-obsidian.jpg",
+      "download": "downloads/02_Liquid_Gold_Obsidian_A.png",
+      "filename": "02_Liquid_Gold_Obsidian_A.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "gold",
+        "luxury",
+        "abstract"
+      ]
+    },
+    {
+      "id": "dds-004",
+      "title": "OLED Ink Dispersion",
+      "category": "Dark & OLED",
+      "description": "Atmospheric ink and smoke with restrained highlights.",
+      "preview": "assets/previews/oled-ink-dispersion.jpg",
+      "download": "downloads/09_OLED_Ink_Dispersion_A.png",
+      "filename": "09_OLED_Ink_Dispersion_A.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "ink",
+        "oled",
+        "smoke"
+      ]
+    },
+    {
+      "id": "dds-005",
+      "title": "Horizon Light Slits",
+      "category": "Minimalist",
+      "description": "A quiet line of light across a near-black horizon.",
+      "preview": "assets/previews/horizon-light-slits.jpg",
+      "download": "downloads/15_Horizon_Light_Slits_A.png",
+      "filename": "15_Horizon_Light_Slits_A.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "minimal",
+        "horizon",
+        "dark"
+      ]
+    }
+  ]
+}
