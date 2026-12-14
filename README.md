@@ -1,25 +1,23 @@
 # Dark Desktop Studio
 
-A lightweight, responsive desktop-wallpaper gallery. The site is static HTML, CSS and vanilla JavaScript; it does not require a paid backend or a build service.
+A responsive 4K desktop-wallpaper gallery built with static HTML, CSS, vanilla JavaScript and a JSON catalog. No paid backend or build service is required.
 
-## Preview locally
-
-Serve the repository root with any static HTTP server and open the local URL. Do not open `index.html` as a `file://` URL: the browser fetches `wallpapers.json` and may block that request.
+## Wallpaper formats
+The collection supports original 3840×2160 SVG vector masters and PNG masters. SVG artwork is resolution-independent. Existing PNG assets remain unchanged. New original vector wallpapers are stored in `downloads/`; each SVG is used as both its preview and download to avoid duplicate assets.
 
 ## Add a wallpaper
+1. Create an original or properly licensed 3840×2160 master (PNG or SVG).
+2. Store it in `downloads/` and add a catalog record with unique ID, title, category, description, resolution, aspect and tags.
+3. Record exact source URL, creator and licence. Never infer a licence from public visibility.
+4. Run `node scripts/validate-catalog.mjs` before committing.
 
-1. Create an original or properly licensed 3840×2160 (or higher) master image.
-2. Export a lightweight 1200×675 JPG preview.
-3. Put the master in `downloads/` and preview in `assets/previews/`.
-4. Add one object to `wallpapers.json` with a unique `id`, title, declared category, description, preview path, download path, filename, resolution, aspect and useful search tags.
-5. Run `node scripts/validate-catalog.mjs` from the repository root before committing.
+“Newest first” follows catalog insertion order. Append records to the end; A–Z sorting is alphabetical.
 
-The gallery’s “Newest first” view uses catalog insertion order, so append new wallpaper records to the end of `wallpapers.json`; A–Z sorting is alphabetical.
+## Rights and provenance
+The new SVG files are original vector compositions created for this project. The stated permission is personal desktop use; redistribution and resale are prohibited. For third-party assets, retain source URL, creator, exact licence and attribution. Wallhaven is a benchmark source, not a licence to republish uploads. Unsplash and Pexels restrictions make them unsuitable as bulk inventory for a competing wallpaper service.
 
-Never claim a resolution that has not been checked. Keep the source URL, creator, exact licence and required attribution for every third-party asset. Prefer original artwork, CC0 or public-domain works; CC BY and CC BY-SA are usable only when their attribution and share-alike conditions are followed. Do not assume an image is free merely because it is publicly viewable. Unsplash's licence excludes compiling images to replicate a competing service, and Pexels prohibits redistributing its content as wallpapers or on a competing wallpaper platform, so neither is an approved bulk wallpaper source for this project. Do not use AI-generated images as evidence of real photography.
+## Validation
+The dependency-free validator checks JSON structure, required fields, unique IDs/titles, categories, resolution/aspect formats, safe local paths, asset existence and actual PNG/SVG dimensions. It reports missing provenance and the 50-wallpaper target.
 
-## Catalog validation
-
-The dependency-free validator checks JSON structure, required fields, unique IDs/titles, declared categories, resolution format, safe repository-relative paths, the existence of every preview/master file, and the actual PNG dimensions of each master against its declared resolution.
-
-Current editorial target: 50 reviewed wallpapers. The validator reports the real count and warns when the target has not yet been reached; it never fabricates placeholder entries.
+## Research discipline
+The Phase 2 tracker recommends testing 10 sample designs before scaling to 200. Demand and competition scores remain hypotheses until direct Google Trends and Pinterest signals are captured. Workshop catalogue counts are supply proxies, not sales.
