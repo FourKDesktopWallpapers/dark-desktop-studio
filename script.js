@@ -1,22 +1,12 @@
-const wallpapers=[{"title":"Geometric Monolith","description":"Architectural minimalism in deep black.","preview":"assets/previews/geometric-monolith.jpg","download":"downloads/01_Geometric_Monolith_A.png","filename":"01_Geometric_Monolith_A.png"},{"title":"Dark Geometric Architecture","description":"Bold geometry with a cinematic dark finish.","preview":"assets/previews/dark-geometric-architecture.jpg","download":"downloads/01_Geometric_Monolith_B.png","filename":"01_Geometric_Monolith_B.png"},{"title":"Liquid Gold on Obsidian","description":"Flowing gold detail against a deep obsidian field.","preview":"assets/previews/liquid-gold-obsidian.jpg","download":"downloads/02_Liquid_Gold_Obsidian_A.png","filename":"02_Liquid_Gold_Obsidian_A.png"},{"title":"OLED Ink Dispersion","description":"Atmospheric ink and smoke with restrained highlights.","preview":"assets/previews/oled-ink-dispersion.jpg","download":"downloads/09_OLED_Ink_Dispersion_A.png","filename":"09_OLED_Ink_Dispersion_A.png"},{"title":"Horizon Light Slits","description":"A quiet line of light across a near-black horizon.","preview":"assets/previews/horizon-light-slits.jpg","download":"downloads/15_Horizon_Light_Slits_A.png","filename":"15_Horizon_Light_Slits_A.png"}];
-const grid=document.getElementById("wallpaper-grid");
-const dialog=document.createElement("dialog");
-dialog.innerHTML='<img alt="Wallpaper preview"><button class="close-preview" type="button">Close preview</button>';
-document.body.appendChild(dialog);
-dialog.querySelector("button").addEventListener("click",()=>dialog.close());
-wallpapers.forEach((w)=>{
- const card=document.createElement("article");card.className="wallpaper-card";
- const img=document.createElement("img");img.src=w.preview;img.alt=w.title+" desktop wallpaper preview";img.loading="lazy";
- const info=document.createElement("div");info.className="card-info";
- const top=document.createElement("div");top.className="card-top";
- const copy=document.createElement("div");const h=document.createElement("h3");h.textContent=w.title;
- const p=document.createElement("p");p.textContent=w.description;copy.append(h,p);
- const tag=document.createElement("span");tag.className="tag";tag.textContent="UHD · 16:9";
- top.append(copy,tag);
- const actions=document.createElement("div");actions.className="actions";
- const dl=document.createElement("a");dl.className="download-btn";dl.href=w.download;dl.download="";dl.textContent="Download 4K PNG";
- const preview=document.createElement("button");preview.className="preview-btn";preview.type="button";preview.textContent="Preview";
- preview.addEventListener("click",()=>{dialog.querySelector("img").src=w.preview;dialog.querySelector("img").alt=w.title;dialog.showModal();});
- actions.append(dl,preview);info.append(top,actions);card.append(img,info);grid.append(card);
-});
-document.getElementById("year").textContent=new Date().getFullYear();
+const PAGE_SIZE=24;
+const grid=document.getElementById("wallpaper-grid"),categoryBox=document.getElementById("categories"),search=document.getElementById("search"),sort=document.getElementById("sort"),loadMore=document.getElementById("load-more"),empty=document.getElementById("empty-state");
+const dialog=document.getElementById("preview-dialog"),dialogImage=document.getElementById("dialog-image"),dialogCaption=document.getElementById("dialog-caption");
+let wallpapers=[],activeCategory="All",visibleCount=PAGE_SIZE,query="";
+const safe=(v)=>String(v??"");
+function make(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;}
+function categories(){const names=["All",...new Set(wallpapers.map(w=>w.category).filter(Boolean))];categoryBox.replaceChildren();names.forEach(name=>{const b=make("button","category"+(name===activeCategory?" active":""),name);b.type="button";b.addEventListener("click",()=>{activeCategory=name;visibleCount=PAGE_SIZE;categories();render();});categoryBox.append(b);});}
+function filtered(){let list=wallpapers.filter(w=>(activeCategory==="All"||w.category===activeCategory)&&(!query||[w.title,w.description,w.category,...(w.tags||[])].join(" ").toLowerCase().includes(query)));if(sort.value==="az")list.sort((a,b)=>a.title.localeCompare(b.title));return list;}
+function card(w){const article=make("article","wallpaper-card"),media=make("div","wallpaper-media"),img=make("img");img.src=w.preview;img.alt=w.title+" wallpaper preview";img.loading="lazy";img.decoding="async";media.append(img);const badge=make("span","resolution-badge",w.resolution||"UHD");media.append(badge);const info=make("div","card-info"),top=make("div","card-top"),copy=make("div"),h=make("h3","",w.title),p=make("p","",w.description),cat=make("span","card-category",w.category);copy.append(h,p,cat);top.append(copy);const actions=make("div","actions"),preview=make("button","preview-btn","Preview"),download=make("a","download-btn","Download ↓");preview.type="button";preview.addEventListener("click",()=>{dialogImage.src=w.preview;dialogImage.alt=w.title;dialogCaption.textContent=w.title+" · "+(w.resolution||"High resolution");dialog.showModal();});download.href=w.download;download.download=w.filename||"";download.setAttribute("aria-label","Download "+w.title);actions.append(preview,download);info.append(top,actions);article.append(media,info);return article;}
+function render(){const list=filtered();grid.replaceChildren();list.slice(0,visibleCount).forEach(w=>grid.append(card(w)));loadMore.hidden=list.length<=visibleCount;empty.hidden=list.length!==0;document.getElementById("collection-count").textContent=list.length+" wallpapers · "+wallpapers.length+" in the full collection";}
+search.addEventListener("input",()=>{query=search.value.trim().toLowerCase();visibleCount=PAGE_SIZE;render();});sort.addEventListener("change",render);loadMore.addEventListener("click",()=>{visibleCount+=PAGE_SIZE;render();});document.querySelector(".dialog-close").addEventListener("click",()=>dialog.close());dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close();});document.getElementById("year").textContent=new Date().getFullYear();
+fetch("wallpapers.json").then(r=>{if(!r.ok)throw Error("Catalog unavailable");return r.json();}).then(data=>{wallpapers=Array.isArray(data.wallpapers)?data.wallpapers:[];categories();render();}).catch(()=>{document.getElementById("collection-count").textContent="The wallpaper catalog could not be loaded.";empty.hidden=false;empty.textContent="Please refresh the page in a moment.";});
