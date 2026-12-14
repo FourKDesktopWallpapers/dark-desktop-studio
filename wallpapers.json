@@ -18,83 +18,103 @@
   "wallpapers": [
     {
       "id": "dds-001",
-      "title": "Geometric Monolith A",
-      "category": "Dark & OLED",
-      "description": "Architectural minimalism in deep black.",
-      "preview": "assets/previews/geometric-monolith.jpg",
-      "download": "downloads/01_Geometric_Monolith_A.png",
-      "filename": "01_Geometric_Monolith_A.png",
+      "title": "Lunar Basalt Pillars",
+      "category": "Landscape",
+      "description": "Basalt columns emerge beneath a quiet moonlit sky.",
+      "preview": "downloads/01-lunar-basalt-pillars.svg",
+      "download": "downloads/01-lunar-basalt-pillars.svg",
+      "filename": "01-lunar-basalt-pillars.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
-        "oled",
-        "geometric",
-        "dark"
-      ]
+        "basalt",
+        "moon",
+        "coast",
+        "minimal"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/01-lunar-basalt-pillars.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
       "id": "dds-002",
-      "title": "Geometric Monolith B",
-      "category": "Dark & OLED",
-      "description": "Bold geometry with a cinematic dark finish.",
-      "preview": "assets/previews/dark-geometric-architecture.jpg",
-      "download": "downloads/01_Geometric_Monolith_B.png",
-      "filename": "01_Geometric_Monolith_B.png",
+      "title": "Amber Glass Sculpture",
+      "category": "Abstract",
+      "description": "A translucent amber sculpture catches a narrow beam of light.",
+      "preview": "downloads/02-amber-glass-sculpture.svg",
+      "download": "downloads/02-amber-glass-sculpture.svg",
+      "filename": "02-amber-glass-sculpture.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
-        "oled",
-        "architecture",
-        "dark"
-      ]
+        "amber",
+        "glass",
+        "sculpture",
+        "luxury"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/02-amber-glass-sculpture.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
       "id": "dds-003",
-      "title": "Liquid Gold on Obsidian",
-      "category": "Abstract",
-      "description": "Flowing gold detail against a deep obsidian field.",
-      "preview": "assets/previews/liquid-gold-obsidian.jpg",
-      "download": "downloads/02_Liquid_Gold_Obsidian_A.png",
-      "filename": "02_Liquid_Gold_Obsidian_A.png",
+      "title": "Arctic Aurora Fjord",
+      "category": "Landscape",
+      "description": "A luminous green aurora arches over a deep arctic fjord.",
+      "preview": "downloads/03-arctic-aurora-fjord.svg",
+      "download": "downloads/03-arctic-aurora-fjord.svg",
+      "filename": "03-arctic-aurora-fjord.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
-        "gold",
-        "luxury",
-        "abstract"
-      ]
+        "arctic",
+        "aurora",
+        "fjord",
+        "night"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/03-arctic-aurora-fjord.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
       "id": "dds-004",
-      "title": "OLED Ink Dispersion",
-      "category": "Dark & OLED",
-      "description": "Atmospheric ink and smoke with restrained highlights.",
-      "preview": "assets/previews/oled-ink-dispersion.jpg",
-      "download": "downloads/09_OLED_Ink_Dispersion_A.png",
-      "filename": "09_OLED_Ink_Dispersion_A.png",
+      "title": "Redline Kinetic Geometry",
+      "category": "Abstract",
+      "description": "Angular crimson geometry cuts through a graphite field.",
+      "preview": "downloads/04-redline-kinetic-geometry.svg",
+      "download": "downloads/04-redline-kinetic-geometry.svg",
+      "filename": "04-redline-kinetic-geometry.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
-        "ink",
-        "oled",
-        "smoke"
-      ]
+        "red",
+        "geometry",
+        "kinetic",
+        "dark"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/04-redline-kinetic-geometry.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
       "id": "dds-005",
-      "title": "Horizon Light Slits",
-      "category": "Minimalist",
-      "description": "A quiet line of light across a near-black horizon.",
-      "preview": "assets/previews/horizon-light-slits.jpg",
-      "download": "downloads/15_Horizon_Light_Slits_A.png",
-      "filename": "15_Horizon_Light_Slits_A.png",
+      "title": "Obsidian Wave Architecture",
+      "category": "Architecture",
+      "description": "A monumental wave-like architectural form in polished black.",
+      "preview": "downloads/05-obsidian-wave-architecture.svg",
+      "download": "downloads/05-obsidian-wave-architecture.svg",
+      "filename": "05-obsidian-wave-architecture.svg",
       "resolution": "3840x2160",
       "aspect": "16:9",
       "tags": [
-        "minimal",
-        "horizon",
-        "dark"
-      ]
+        "obsidian",
+        "architecture",
+        "wave",
+        "black"
+      ],
+      "sourceUrl": "https://github.com/amolzinjurke5449-eng/dark-desktop-studio/blob/feat/catalog-validation-seo/downloads/05-obsidian-wave-architecture.svg",
+      "creator": "Dark Desktop Studio — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited."
     },
     {
       "id": "dds-006",
