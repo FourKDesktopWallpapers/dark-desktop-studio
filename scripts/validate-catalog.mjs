@@ -4,9 +4,11 @@ import path from "node:path";
 const root = process.cwd();
 const catalogPath = path.join(root, "wallpapers.json");
 const errors = [];
-const warn = [];
+const warnings = [];
 
 function fail(message) { errors.push(message); }
+function warn(message) { warnings.push(message); }
+
 function existsInsideRepo(relativePath, label, id) {
   if (typeof relativePath !== "string" || !relativePath.trim()) {
     fail(`[${id}] Missing ${label} path.`);
@@ -56,19 +58,38 @@ if (!Array.isArray(catalog.wallpapers)) {
         fail(`[${id}] Required field "${field}" is missing.`);
       }
     }
-    if (ids.has(wallpaper.id)) fail(`Duplicate wallpaper id: ${wallpaper.id}`);
-    ids.add(wallpaper.id);
-    const normalizedTitle = (wallpaper.title || "").trim().toLowerCase();
+
+    if (wallpaper?.id) {
+      if (ids.has(wallpaper.id)) fail(`Duplicate wallpaper id: ${wallpaper.id}`);
+      ids.add(wallpaper.id);
+    }
+    const normalizedTitle = (wallpaper?.title || "").trim().toLowerCase();
     if (normalizedTitle && titles.has(normalizedTitle)) fail(`Duplicate wallpaper title: ${wallpaper.title}`);
-    titles.add(normalizedTitle);
-    if (wallpaper.category && !categories.has(wallpaper.category)) {
+    if (normalizedTitle) titles.add(normalizedTitle);
+
+    if (wallpaper?.category && !categories.has(wallpaper.category)) {
       fail(`[${id}] Category "${wallpaper.category}" is not declared in catalog.categories.`);
     }
-    if (wallpaper.resolution && !/^\d{3,5}x\d{3,5}$/.test(wallpaper.resolution)) {
+    if (wallpaper?.resolution && !/^\d{3,5}x\d{3,5}$/.test(wallpaper.resolution)) {
       fail(`[${id}] Invalid resolution format: ${wallpaper.resolution}`);
     }
-    existsInsideRepo(wallpaper.preview, "preview", id);
-    existsInsideRepo(wallpaper.download, "download", id);
+    if (wallpaper?.aspect && !/^\d{1,2}:\d{1,2}$/.test(wallpaper.aspect)) {
+      fail(`[${id}] Invalid aspect format: ${wallpaper.aspect}`);
+    }
+    if (wallpaper?.tags !== undefined && (!Array.isArray(wallpaper.tags) || wallpaper.tags.some(tag => typeof tag !== "string" || !tag.trim()))) {
+      fail(`[${id}] tags must be an array of non-empty strings.`);
+    }
+    if (typeof wallpaper?.filename === "string" && typeof wallpaper?.download === "string" &&
+        path.basename(wallpaper.download) !== wallpaper.filename) {
+      fail(`[${id}] filename must match the final segment of the download path.`);
+    }
+
+    existsInsideRepo(wallpaper?.preview, "preview", id);
+    existsInsideRepo(wallpaper?.download, "download", id);
+
+    if (!wallpaper?.sourceUrl || !wallpaper?.creator || !wallpaper?.license) {
+      warn(`[${id}] Asset provenance is incomplete; verify source URL, creator and exact licence before publication.`);
+    }
   }
 }
 
@@ -86,6 +107,10 @@ const categoryCounts = Object.fromEntries(
 );
 console.log(`PASS: Catalog structure and local asset paths are valid (${count} wallpapers).`);
 console.log("Category counts:", JSON.stringify(categoryCounts));
+if (warnings.length) {
+  console.warn(`PROVENANCE REVIEW: ${warnings.length} wallpaper(s) need source/licence verification.`);
+  for (const warning of warnings) console.warn(" - " + warning);
+}
 if (count < 50) {
   console.warn(`INCOMPLETE CONTENT: ${count}/50 wallpapers are published; ${50 - count} more approved assets are required.`);
 }
