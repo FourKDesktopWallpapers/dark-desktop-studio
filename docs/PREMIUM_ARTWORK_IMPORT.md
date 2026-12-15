@@ -43,3 +43,8 @@ The browser QA script checks the catalog count dynamically (minimum 50), so it r
 ### Batch 03 — 1 candidate
 
 Abyssal Eventide (Space / black hole). Master: 3840×2160 PNG; preview: 1600×900 JPG. Generated source: 1672×941, center-cropped to 1672×940 for exact 16:9 framing before Lanczos resizing and mild sharpening. It is explicitly marked `upscaled: true`. Visual review confirms a distinct cosmic subject, dark left-side negative space for desktop icons, and no visible text or watermark. ZIP integrity, PNG/JPEG signatures, dimensions, and manifest provenance checks passed. It is not in the live catalog and has not been deployed.
+
+
+### Batch 04 — 1 candidate
+
+Desert Observatory Afterglow (Architecture). Master: 3840×2160 PNG; preview: 1600×900 JPG. Generated source: 1648×928, center-cropped to 16:9 before Lanczos resizing and mild sharpening. It is explicitly marked `upscaled: true`; it is not native 4K. Visual review confirms the observatory is positioned on the right with broad dark negative space on the left for desktop icons. PNG/JPEG signatures, exact dimensions, manifest source-resolution fields, and ZIP integrity passed local checks. Rights status remains pending. This candidate is not in the live catalog and has not been deployed.
