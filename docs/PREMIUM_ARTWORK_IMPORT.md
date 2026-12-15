@@ -22,7 +22,7 @@ Each manifest entry must declare a unique `id`, `title`, an existing site `categ
 5. Run `node scripts/validate-catalog.mjs` and `node scripts/qa-site.mjs`.
 6. Only then open a PR and deploy. Do not run the renderer over imported AI artwork: it is designed to regenerate the existing 50 SVG-backed collection.
 
-The importer refuses duplicate IDs/titles, unknown categories, unsafe or missing paths, invalid file signatures/dimensions, and destination overwrites. It performs a dry-run without writing files. If a copy fails, it removes files copied during that attempt.
+The importer refuses duplicate IDs/titles, unknown categories, unsafe or missing paths, invalid file signatures/dimensions, and destination overwrites. It performs a dry-run without writing files. If a copy fails, it removes files copied during that attempt. The importer does not invent a public source URL or usage rights: it marks rights as pending unless the manifest supplies an approved license. Do not publish assets while rights are pending.
 
 ## Resolution honesty
 
@@ -38,7 +38,7 @@ Alpine Golden Hour, Lion Valley Sentinel, and Rainforest Tiger Watch. All three 
 
 Abyssal Blue Mantas (Nature / underwater). Master: 3840×2160 PNG; preview: 1600×900 JPG. Source: 1672×941, center-cropped to 1672×940 for 16:9 before Lanczos resizing. It is explicitly marked `upscaled: true`. The preview was visually inspected for subject separation, desktop-icon negative space, and obvious generation artifacts. The candidate batch ZIP passed archive integrity and image dimension/signature checks. It is not in the live catalog and has not been deployed.
 
-Do not treat candidate batches as published wallpaper inventory. The current live catalog remains the existing 50-item collection until the binary assets are uploaded, imported, catalog-validated, browser-tested, and deployed.
+The browser QA script checks the catalog count dynamically (minimum 50), so it remains valid after approved batches are imported. Do not treat candidate batches as published wallpaper inventory. The current live catalog remains the existing 50-item collection until the binary assets are uploaded, imported, catalog-validated, browser-tested, and deployed.
 
 ### Batch 03 — 1 candidate
 
