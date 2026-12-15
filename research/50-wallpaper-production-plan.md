@@ -48,5 +48,9 @@ These are directional platform signals only. They are not verified sales, search
 8. Verify the deployed GitHub Pages site and sample downloads from the public URL.
 9. Measure actual engagement before expanding the collection.
 
-## Current status (2026-12-15)
-The repository currently contains 50 catalog entries, but those entries still point to SVG masters. Five PNG files were found in the downloads directory, but they do not establish a complete 50-image collection. The 50 new PNG masters and matching previews are **not yet produced or published**. Do not change catalog paths or claim completion until each real file has passed QA.
+## Current status (2026-12-15 — verified repository update)
+The repository contains 50 catalog entries, 50 rasterized PNG masters at 3840 × 2160, and 50 matching JPG previews at 1600 × 900. The catalog points to these raster files and retains each SVG as its source vector. The existing GitHub Actions validation + browser QA workflow passed for the release branch, and the GitHub Pages deployment workflow completed successfully.
+
+Important quality distinction: these 50 PNGs are raster exports of the existing vector compositions. They are valid 4K raster downloads, but they are not 50 newly created photorealistic or AI-generated image artworks. A successful dimension check does not establish premium visual quality, visual uniqueness, or desktop demand. The original SVG sources remain preserved.
+
+The premium artwork upgrade is therefore still open. Keep the current live collection intact while producing a separately tracked, visually reviewed replacement batch. Do not claim the premium-art upgrade complete until each candidate has been inspected, matched with a preview, integrated into the catalog, and passed the existing validator and browser QA.
