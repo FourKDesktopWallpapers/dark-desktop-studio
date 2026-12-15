@@ -6,7 +6,7 @@ import sharp from "sharp";
 
 const root = process.cwd();
 const catalog = JSON.parse(fs.readFileSync(path.join(root, "wallpapers.json"), "utf8"));
-if (catalog.wallpapers.length !== 50) throw new Error("Expected 50 catalog items.");
+if (!Array.isArray(catalog.wallpapers) || catalog.wallpapers.length < 50) throw new Error("Expected at least 50 catalog items.");
 for (const item of catalog.wallpapers) {
   for (const field of ["preview", "download"]) {
     const file = path.resolve(root, item[field]);
@@ -39,7 +39,7 @@ try {
   desktop.on("pageerror",e=>errors.push(e.message));
   await desktop.goto("http://127.0.0.1:4173/",{waitUntil:"networkidle"});
   await desktop.locator("#collection-count").waitFor();
-  if (!(await desktop.locator("#collection-count").innerText()).includes("50 wallpapers")) throw new Error("Desktop catalog count failed.");
+  if (!(await desktop.locator("#collection-count").innerText()).includes(catalog.wallpapers.length + " wallpapers")) throw new Error("Desktop catalog count failed.");
   if (await desktop.locator(".wallpaper-card").count()!==24) throw new Error("Desktop initial pagination failed.");
   const first=desktop.locator(".wallpaper-card").first();
   await first.locator(".preview-btn").click();
