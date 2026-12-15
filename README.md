@@ -4,13 +4,13 @@ A responsive, free-to-browse 4K desktop wallpaper gallery built with static HTML
 
 ## Current collection
 
-- 50 catalogued wallpapers
-- 3840×2160 (16:9) SVG masters
+- 51 catalogued wallpapers
+- 3840×2160 (16:9) masters with matching 1600×900 JPG previews
 - 10 browsing categories
 - Search, category filters, favourites, preview dialog and direct downloads
 - Responsive layout; no account or paid subscription required
 
-The current launch collection is vector artwork, not photographic imagery. The website labels the artwork accurately and does not claim that SVG vector compositions are photographs.
+The collection is original project vector artwork, not photographic imagery. The website labels the artwork accurately and does not claim that vector compositions are photographs. The 51st entry, Stormlight Coast (`dds-051`), is included in the live catalog with its original SVG source, 4K PNG master and JPG preview.
 
 ## Add a wallpaper
 
@@ -18,6 +18,7 @@ The current launch collection is vector artwork, not photographic imagery. The w
 2. Store it in `downloads/` and add a catalog record with a unique ID, title, category, description, resolution, aspect and tags.
 3. Record the exact source URL, creator and licence. Never infer a licence from public visibility.
 4. Run `node scripts/validate-catalog.mjs` before committing.
+5. For candidate PNG/JPG batches, follow [the premium artwork import guide](docs/PREMIUM_ARTWORK_IMPORT.md) and complete rights review before publication.
 
 “Newest first” follows catalog insertion order. Append records to the end; A–Z sorting is alphabetical.
 
@@ -27,7 +28,7 @@ The current catalog is made of project vector compositions. The stated permissio
 
 ## Validation
 
-The dependency-free validator checks JSON structure, required fields, unique IDs/titles, categories, resolution/aspect formats, safe local paths, asset existence and actual PNG/SVG dimensions. It reports missing provenance and the 50-wallpaper target.
+The dependency-free validator checks JSON structure, required fields, unique IDs/titles, categories, resolution/aspect formats, safe local paths, asset existence and actual PNG/SVG dimensions. It reports missing provenance and the 50-wallpaper target. The browser QA validates every catalog master and preview, Pinterest creative dimensions, desktop and mobile rendering, search, favourites, preview and PNG downloads.
 
 ## Research discipline
 
