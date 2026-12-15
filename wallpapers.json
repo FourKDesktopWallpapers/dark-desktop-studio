@@ -1136,6 +1136,32 @@
       "sourceVector": "downloads/50-surreal-lunar-garden.svg",
       "previewResolution": "1600x900",
       "format": "PNG"
+    },
+    {
+      "id": "dds-051",
+      "title": "Stormlight Coast",
+      "category": "Landscape",
+      "description": "A solitary lighthouse watches over a storm-carved basalt coast as golden sunset light breaks through deep Atlantic clouds.",
+      "preview": "assets/previews/generated/dds-051-stormlight-coast.jpg",
+      "download": "downloads/masters/dds-051-stormlight-coast.png",
+      "filename": "dds-051-stormlight-coast.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "stormlight",
+        "coast",
+        "lighthouse",
+        "ocean",
+        "sunset",
+        "basalt",
+        "landscape"
+      ],
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/masters/dds-051-stormlight-coast.png",
+      "creator": "FourK Desktop Wallpapers — original vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/premium-stormlight-coast.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     }
   ]
 }
