@@ -1,0 +1,33 @@
+# Premium artwork batch import
+
+This repository supports safe, offline-first import of new wallpaper assets without changing the live catalog until the files are present and validated.
+
+## Candidate batch layout
+
+```text
+premium_artwork_batch_01/
+  asset-manifest.json
+  masters/<id>-<slug>.png
+  previews/<id>-<slug>.jpg
+```
+
+Each manifest entry must declare a unique `id`, `title`, an existing site `category`, relative `master` and `preview` paths, `masterResolution: "3840x2160"`, `previewResolution: "1600x900"`, and the actual `sourceResolution`. Set `upscaled: true` when the generated source was smaller than the delivered master.
+
+## Safe import sequence
+
+1. Inspect the source artwork and preview visually. Reject duplicates, watermarks, malformed subjects, and low-detail outputs.
+2. Run `node scripts/validate-artwork-batch.mjs premium_artwork_batch_01`.
+3. Run a dry-run: `node scripts/import-artwork-batch.mjs premium_artwork_batch_01 . --dry-run`.
+4. Import: `node scripts/import-artwork-batch.mjs premium_artwork_batch_01 .`.
+5. Run `node scripts/validate-catalog.mjs` and `node scripts/qa-site.mjs`.
+6. Only then open a PR and deploy. Do not run the renderer over imported AI artwork: it is designed to regenerate the existing 50 SVG-backed collection.
+
+The importer refuses duplicate IDs/titles, unknown categories, unsafe or missing paths, invalid file signatures/dimensions, and destination overwrites. It performs a dry-run without writing files. If a copy fails, it removes files copied during that attempt.
+
+## Resolution honesty
+
+A 3840×2160 file can still be an upscale from a smaller source. Keep `sourceResolution` and `upscaled` metadata truthful. Do not describe upscaled images as native 4K source captures. The importer records those fields in the catalog.
+
+## Current candidate batch status
+
+Batch 01 has three reviewed candidates (Alpine Golden Hour, Lion Valley Sentinel, Rainforest Tiger Watch). All three masters are 3840×2160 PNG and previews are 1600×900 JPG. Their generated source resolution is about 1672×941, so all are explicitly marked upscaled. They are not in the live catalog yet.
