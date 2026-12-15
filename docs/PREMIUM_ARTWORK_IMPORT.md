@@ -39,3 +39,7 @@ Alpine Golden Hour, Lion Valley Sentinel, and Rainforest Tiger Watch. All three 
 Abyssal Blue Mantas (Nature / underwater). Master: 3840×2160 PNG; preview: 1600×900 JPG. Source: 1672×941, center-cropped to 1672×940 for 16:9 before Lanczos resizing. It is explicitly marked `upscaled: true`. The preview was visually inspected for subject separation, desktop-icon negative space, and obvious generation artifacts. The candidate batch ZIP passed archive integrity and image dimension/signature checks. It is not in the live catalog and has not been deployed.
 
 Do not treat candidate batches as published wallpaper inventory. The current live catalog remains the existing 50-item collection until the binary assets are uploaded, imported, catalog-validated, browser-tested, and deployed.
+
+### Batch 03 — 1 candidate
+
+Abyssal Eventide (Space / black hole). Master: 3840×2160 PNG; preview: 1600×900 JPG. Generated source: 1672×941, center-cropped to 1672×940 for exact 16:9 framing before Lanczos resizing and mild sharpening. It is explicitly marked `upscaled: true`. Visual review confirms a distinct cosmic subject, dark left-side negative space for desktop icons, and no visible text or watermark. ZIP integrity, PNG/JPEG signatures, dimensions, and manifest provenance checks passed. It is not in the live catalog and has not been deployed.
