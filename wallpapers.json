@@ -1162,6 +1162,106 @@
       "sourceVector": "downloads/premium-stormlight-coast.svg",
       "previewResolution": "1600x900",
       "format": "PNG"
+    },
+    {
+      "id": "dds-052",
+      "title": "Lion of the Ember Dunes",
+      "category": "Fantasy",
+      "description": "A regal geometric lion emerges from ember-lit desert shadows, with warm metallic mane detail and generous icon-safe negative space.",
+      "preview": "assets/previews/generated/dds-052-lion-of-the-ember-dunes.jpg",
+      "download": "downloads/masters/dds-052-lion-of-the-ember-dunes.png",
+      "filename": "dds-052-lion-of-the-ember-dunes.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "lion",
+        "wildlife",
+        "ember",
+        "gold",
+        "dark fantasy",
+        "4k"
+      ],
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/52-lion-of-the-ember-dunes.svg",
+      "creator": "FourK Desktop Wallpapers — original project vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/52-lion-of-the-ember-dunes.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
+    },
+    {
+      "id": "dds-053",
+      "title": "Alpine Glassfall",
+      "category": "Landscape",
+      "description": "Layered alpine peaks frame a glacial river beneath flowing jade aurora ribbons and a deep midnight sky.",
+      "preview": "assets/previews/generated/dds-053-alpine-glassfall.jpg",
+      "download": "downloads/masters/dds-053-alpine-glassfall.png",
+      "filename": "dds-053-alpine-glassfall.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "alpine",
+        "mountains",
+        "aurora",
+        "glacier",
+        "landscape",
+        "4k"
+      ],
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/53-alpine-glassfall.svg",
+      "creator": "FourK Desktop Wallpapers — original project vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/53-alpine-glassfall.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
+    },
+    {
+      "id": "dds-054",
+      "title": "Monsoon Neon District",
+      "category": "Cyberpunk",
+      "description": "A rain-soaked futuristic skyline glows with restrained magenta, violet and cyan reflections against a midnight city.",
+      "preview": "assets/previews/generated/dds-054-monsoon-neon-district.jpg",
+      "download": "downloads/masters/dds-054-monsoon-neon-district.png",
+      "filename": "dds-054-monsoon-neon-district.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "cyberpunk",
+        "neon",
+        "city",
+        "rain",
+        "night",
+        "4k"
+      ],
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/54-monsoon-neon-district.svg",
+      "creator": "FourK Desktop Wallpapers — original project vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/54-monsoon-neon-district.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
+    },
+    {
+      "id": "dds-055",
+      "title": "Jade Atrium After Rain",
+      "category": "Architecture",
+      "description": "A modern glass atrium, reflecting pool and sculptural tropical planting create a calm architectural desktop scene.",
+      "preview": "assets/previews/generated/dds-055-jade-atrium-after-rain.jpg",
+      "download": "downloads/masters/dds-055-jade-atrium-after-rain.png",
+      "filename": "dds-055-jade-atrium-after-rain.png",
+      "resolution": "3840x2160",
+      "aspect": "16:9",
+      "tags": [
+        "architecture",
+        "atrium",
+        "botanical",
+        "jade",
+        "minimal",
+        "4k"
+      ],
+      "sourceUrl": "https://github.com/FourKDesktopWallpapers/dark-desktop-studio/blob/main/downloads/55-jade-atrium-after-rain.svg",
+      "creator": "FourK Desktop Wallpapers — original project vector artwork",
+      "license": "Original project artwork; personal desktop use permitted; redistribution or resale prohibited.",
+      "sourceVector": "downloads/55-jade-atrium-after-rain.svg",
+      "previewResolution": "1600x900",
+      "format": "PNG"
     }
   ]
 }
