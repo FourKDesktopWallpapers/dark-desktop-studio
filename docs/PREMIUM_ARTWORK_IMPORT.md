@@ -16,9 +16,9 @@ Each manifest entry must declare a unique `id`, `title`, an existing site `categ
 ## Safe import sequence
 
 1. Inspect the source artwork and preview visually. Reject duplicates, watermarks, malformed subjects, and low-detail outputs.
-2. Run `node scripts/validate-artwork-batch.mjs premium_artwork_batch_01`.
-3. Run a dry-run: `node scripts/import-artwork-batch.mjs premium_artwork_batch_01 . --dry-run`.
-4. Import: `node scripts/import-artwork-batch.mjs premium_artwork_batch_01 .`.
+2. Run `node scripts/validate-artwork-batch.mjs <candidate-batch-folder>`.
+3. Run a dry-run: `node scripts/import-artwork-batch.mjs <candidate-batch-folder> . --dry-run`.
+4. Import: `node scripts/import-artwork-batch.mjs <candidate-batch-folder> .`.
 5. Run `node scripts/validate-catalog.mjs` and `node scripts/qa-site.mjs`.
 6. Only then open a PR and deploy. Do not run the renderer over imported AI artwork: it is designed to regenerate the existing 50 SVG-backed collection.
 
@@ -28,6 +28,14 @@ The importer refuses duplicate IDs/titles, unknown categories, unsafe or missing
 
 A 3840×2160 file can still be an upscale from a smaller source. Keep `sourceResolution` and `upscaled` metadata truthful. Do not describe upscaled images as native 4K source captures. The importer records those fields in the catalog.
 
-## Current candidate batch status
+## Candidate batch status
 
-Batch 01 has three reviewed candidates (Alpine Golden Hour, Lion Valley Sentinel, Rainforest Tiger Watch). All three masters are 3840×2160 PNG and previews are 1600×900 JPG. Their generated source resolution is about 1672×941, so all are explicitly marked upscaled. They are not in the live catalog yet.
+### Batch 01 — 3 candidates
+
+Alpine Golden Hour, Lion Valley Sentinel, and Rainforest Tiger Watch. All three masters are 3840×2160 PNG and previews are 1600×900 JPG. Their generated source resolution is about 1672×941, so all are explicitly marked upscaled. They are not in the live catalog.
+
+### Batch 02 — 1 candidate
+
+Abyssal Blue Mantas (Nature / underwater). Master: 3840×2160 PNG; preview: 1600×900 JPG. Source: 1672×941, center-cropped to 1672×940 for 16:9 before Lanczos resizing. It is explicitly marked `upscaled: true`. The preview was visually inspected for subject separation, desktop-icon negative space, and obvious generation artifacts. The candidate batch ZIP passed archive integrity and image dimension/signature checks. It is not in the live catalog and has not been deployed.
+
+Do not treat candidate batches as published wallpaper inventory. The current live catalog remains the existing 50-item collection until the binary assets are uploaded, imported, catalog-validated, browser-tested, and deployed.
