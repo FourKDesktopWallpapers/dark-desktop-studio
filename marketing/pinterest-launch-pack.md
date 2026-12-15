@@ -16,6 +16,10 @@ Explore original 4K desktop wallpaper artwork from FourK Desktop Wallpapers. Bro
 ## Hashtags
 #4KWallpaper #DesktopWallpaper #OLEDWallpaper #DarkAesthetic #MinimalistDesktop
 
+## Final launch creatives
+
+The three repository creatives are refreshed to use the new lion, alpine aurora and liquid-gold hero artwork. Each source is 1000×1500 (2:3) and is rasterized to PNG by the asset workflow. The copy identifies the collection as original 4K desktop artwork; do not imply photographic imagery where the hero art is vector illustration.
+
 ## Publishing checklist
 - Create 1000×1500 (2:3) pin artwork from the actual wallpaper with a readable title and 3840×2160 label.
 - Link each pin to the relevant collection or wallpaper page.

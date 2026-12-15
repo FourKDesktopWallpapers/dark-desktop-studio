@@ -4,13 +4,13 @@ A responsive, free-to-browse 4K desktop wallpaper gallery built with static HTML
 
 ## Current collection
 
-- 51 catalogued wallpapers
+- 55 catalogued wallpapers
 - 3840×2160 (16:9) masters with matching 1600×900 JPG previews
 - 10 browsing categories
 - Search, category filters, favourites, preview dialog and direct downloads
 - Responsive layout; no account or paid subscription required
 
-The collection is original project vector artwork, not photographic imagery. The website labels the artwork accurately and does not claim that vector compositions are photographs. The 51st entry, Stormlight Coast (`dds-051`), is included in the live catalog with its original SVG source, 4K PNG master and JPG preview.
+The collection is original project vector artwork, not photographic imagery. The website labels the artwork accurately and does not claim that vector compositions are photographs. The 51st entry, Stormlight Coast (`dds-051`), and four new original artworks (`dds-052`–`dds-055`) are included in the catalog. The new artworks add a lion-led fantasy scene, alpine aurora landscape, neon city and jade architectural atrium. Each is authored as an original 3840×2160 vector master and rasterized to PNG/JPG by the repository workflow.
 
 ## Add a wallpaper
 
