@@ -5,8 +5,8 @@ import sharp from "sharp";
 const root = process.cwd();
 const catalogPath = path.join(root, "wallpapers.json");
 const catalog = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
-if (!Array.isArray(catalog.wallpapers) || catalog.wallpapers.length !== 50) {
-  throw new Error("Expected exactly 50 wallpaper records; refusing partial rasterization.");
+if (!Array.isArray(catalog.wallpapers) || catalog.wallpapers.length < 50) {
+  throw new Error("Expected at least 50 wallpaper records; refusing incomplete rasterization.");
 }
 const slug = value => value.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const exists = p => fs.existsSync(path.join(root, p));
@@ -53,4 +53,4 @@ for (let i = 1; i <= 3; i++) {
   if (meta.width !== 1000 || meta.height !== 1500) throw new Error("Pinterest creative must be 1000x1500: " + target);
 }
 fs.writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + "\n");
-console.log("RASTER PASS: 50 x 3840x2160 PNG masters, 50 x 1600x900 JPG previews, 3 x 1000x1500 Pinterest PNG creatives.");
+console.log("RASTER PASS: " + catalog.wallpapers.length + " x 3840x2160 PNG masters, " + catalog.wallpapers.length + " x 1600x900 JPG previews, 3 x 1000x1500 Pinterest PNG creatives.");
