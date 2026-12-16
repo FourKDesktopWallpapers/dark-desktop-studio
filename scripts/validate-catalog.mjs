@@ -152,7 +152,7 @@ if (!Array.isArray(catalog.wallpapers)) {
 
 
     const sourceImage = localFile(wallpaper?.sourceImage, "sourceImage", id);
-    if (sourceImage && /\\.svg$/i.test(sourceImage)) {
+    if (sourceImage && /\.svg$/i.test(sourceImage)) {
       fail("[" + id + "] sourceImage must be a raster image, not SVG.");
     }
     const review = wallpaper?.qualityReview;
@@ -174,7 +174,7 @@ if (!Array.isArray(catalog.wallpapers)) {
       }
     }
     if (masterPath) {
-      if (/\\.svg$/i.test(masterPath)) fail("[" + id + "] Master must be raster PNG/JPG, not SVG.");
+      if (/\.svg$/i.test(masterPath)) fail("[" + id + "] Master must be raster PNG/JPG, not SVG.");
       const dimensions = imageSize(masterPath);
       if (!dimensions) {
         fail("[" + id + "] Master must be a valid PNG or JPEG raster image.");
