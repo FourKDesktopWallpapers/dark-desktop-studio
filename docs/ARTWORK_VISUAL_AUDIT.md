@@ -62,4 +62,17 @@ Checkpoint after batch 2: 10 of 55 reviewed; all 10 rejected; 45 remained.
 | dds-014 | OLED Ink Drop Dispersion | 3840x2160 | REJECT — near-identical orbital polygon composition to dds-011/013; does not depict convincing fluid/ink dispersion |
 | dds-015 | Minimalist Laser-Etched Circuitry | 3840x2160 | REJECT — simple glowing sphere and line motif; not a detailed circuit-board macro or premium technology scene |
 
-Total reviewed: 15 of 55. Total rejected: 15 of 15 reviewed. Remaining 40 not yet visually reviewed.
+Checkpoint after batch 3: 15 of 55 reviewed; all 15 rejected; 40 remained.
+
+
+## Fourth sample batch — visually inspected
+
+| ID | Title | Declared master size | Visual review |
+|---|---|---:|---|
+| dds-016 | Celestial Orbit Rings | 3840x2160 | REJECT — flat shaded sphere with a single outlined ring; no realistic planetary surface, ring particles, or astrophotographic depth |
+| dds-017 | Violet Nebula Over a Dark Horizon | 3840x2160 | REJECT — repeats the same sphere-and-ring motif as dds-016; no nebula cloud structures or meaningful concept distinction |
+| dds-018 | Saturn Silhouette and Dust | 3840x2160 | REJECT — same generic sphere-and-ring construction again; lacks Saturn atmospheric bands, ring detail, and realistic light |
+| dds-019 | Astronaut in Pitch-Black Orbit | 3840x2160 | REJECT — title/brief mismatch: image shows another ringed sphere and no astronaut; clear catalog-to-artwork mismatch |
+| dds-020 | Aurora Over Glass Mirror Lake | 3840x2160 | REJECT — flat polygon mountain layers and gradient sky; no aurora curtains, realistic lake reflection, or photographic detail |
+
+Current audit total: 20 of 55 reviewed; 20 rejected; 35 remain. All dimensions above are catalog-declared; visual inspection is separate from pixel-dimension verification.
