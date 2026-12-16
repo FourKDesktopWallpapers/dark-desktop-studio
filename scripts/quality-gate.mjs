@@ -41,7 +41,7 @@ if (!Array.isArray(catalog.wallpapers) || catalog.wallpapers.length < 50) {
     }
     try {
       const meta = await sharp(file).metadata();
-      if (!["png", "jpeg", "webp"].includes(meta.format)) add("[" + id + "] unsupported raster format.");
+      if (!["png", "jpeg"].includes(meta.format)) add("[" + id + "] unsupported raster format.");
       if (meta.width < 3840 || meta.height < 2160) {
         add("[" + id + "] source artwork must be at least 3840x2160 before export; found " + meta.width + "x" + meta.height + ".");
       }
