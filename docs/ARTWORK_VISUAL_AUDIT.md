@@ -39,3 +39,15 @@ The first five catalog masters were fetched from this branch and visually inspec
 - Produce replacement artwork in small reviewable batches, starting with high-impact categories.
 - Upload approved binary assets, update catalog references, render previews, then run the combined validator and browser QA workflow.
 - Do not merge or deploy until all required checks pass.
+
+## Second sample batch — visually inspected
+
+| ID | Title | Declared master size | Visual review |
+|---|---|---:|---|
+| dds-006 | True Black Geometric Monoliths | 3840x2160 | REJECT — abstract polygon and orbital line motif; lacks rich material detail and a distinctive premium scene |
+| dds-007 | Liquid Gold on Obsidian — Vector Flow | 3840x2160 | REJECT — simple flat teal leaf/ribbon vector motif; weak detail and visual depth |
+| dds-008 | Bioluminescent Deep Sea Abyss | 3840x2160 | REJECT — single gradient sphere with orbit line on flat background; not a convincing underwater scene |
+| dds-009 | Minimalist Neon Line Art Topographies | 3840x2160 | REJECT — simple ringed sphere and flat horizon; insufficient subject detail and depth |
+| dds-010 | Eclipse and Corona Solar Rings | 3840x2160 | REJECT — minimal abstract orbital illustration; does not deliver a detailed solar/celestial scene |
+
+Total reviewed: 10 of 55. Total rejected: 10 of 10 reviewed. Remaining 45 not yet visually reviewed.
