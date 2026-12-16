@@ -21,8 +21,8 @@ The first five catalog masters were fetched from this branch and visually inspec
 - Repository tree contains 55 PNG files under downloads/masters and 55 JPG files under assets/previews/generated.
 - Catalog declares 3840x2160 masters and 1600x900 previews.
 - File counts and declared dimensions do not establish visual quality or prove original native-resolution artwork.
-- Five examples above were visually rejected despite the declared 4K dimensions.
-- This is a sample audit only; the remaining 50 masters have not yet been visually reviewed.
+- Fifteen examples above were visually rejected despite the declared 4K dimensions.
+- This is a sample audit only; the remaining 40 masters have not yet been visually reviewed.
 
 ## Acceptance standard for replacement artwork
 1. Distinctive composition with a clear focal subject.
@@ -35,7 +35,7 @@ The first five catalog masters were fetched from this branch and visually inspec
 8. Keep old assets until replacements pass review and site QA passes.
 
 ## Next work
-- Visually audit the remaining 50 existing masters.
+- Visually audit the remaining 40 existing masters.
 - Produce replacement artwork in small reviewable batches, starting with high-impact categories.
 - Upload approved binary assets, update catalog references, render previews, then run the combined validator and browser QA workflow.
 - Do not merge or deploy until all required checks pass.
