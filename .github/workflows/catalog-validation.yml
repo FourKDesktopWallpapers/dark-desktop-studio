@@ -38,7 +38,9 @@ jobs:
         run: |
           npm install --no-save sharp playwright
           npx playwright install --with-deps chromium
-      - name: Render all 4K masters, previews and Pinterest creatives
+      - name: Enforce approved full-resolution artwork
+        run: node scripts/quality-gate.mjs
+      - name: Render 4K masters, previews and Pinterest creatives
         run: node scripts/render-wallpapers.mjs
       - name: Validate catalog and actual image dimensions
         run: node scripts/validate-catalog.mjs
@@ -55,6 +57,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Generated assets already up to date."
           else
-            git commit -m "Generate 4K PNG masters and optimized previews"
+            git commit -m "Generate approved 4K masters and optimized previews"
             git push origin "HEAD:${PR_BRANCH}"
           fi
