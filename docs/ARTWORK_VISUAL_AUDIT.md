@@ -50,7 +50,7 @@ The first five catalog masters were fetched from this branch and visually inspec
 | dds-009 | Minimalist Neon Line Art Topographies | 3840x2160 | REJECT — simple ringed sphere and flat horizon; insufficient subject detail and depth |
 | dds-010 | Eclipse and Corona Solar Rings | 3840x2160 | REJECT — minimal abstract orbital illustration; does not deliver a detailed solar/celestial scene |
 
-Total reviewed: 10 of 55. Total rejected: 10 of 10 reviewed. Remaining 45 not yet visually reviewed.
+Checkpoint after batch 2: 10 of 55 reviewed; all 10 rejected; 45 remained.
 
 ## Third sample batch — visually inspected
 
