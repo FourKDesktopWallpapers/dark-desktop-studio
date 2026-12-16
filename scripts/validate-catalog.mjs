@@ -150,13 +150,31 @@ if (!Array.isArray(catalog.wallpapers)) {
       fail("[" + id + "] Filename does not match download path.");
     }
 
+
+    const sourceImage = localFile(wallpaper?.sourceImage, "sourceImage", id);
+    if (sourceImage && /\\.svg$/i.test(sourceImage)) {
+      fail("[" + id + "] sourceImage must be a raster image, not SVG.");
+    }
+    const review = wallpaper?.qualityReview;
+    if (review?.status !== "approved" || !review?.reviewer || !review?.notes || !review?.uniquenessKey) {
+      fail("[" + id + "] Explicit approved visual review and unique concept key are required.");
+    }
+    if (!wallpaper?.sourceUrl || !wallpaper?.creator || !wallpaper?.license) {
+      fail("[" + id + "] sourceUrl, creator and license provenance are required.");
+    }
+
     const previewPath = localFile(wallpaper?.preview, "preview", id);
     const masterPath = localFile(wallpaper?.download, "download", id);
 
     if (previewPath) {
-      checkAspect(imageSize(previewPath), wallpaper?.aspect, "Preview", id);
+      const previewDimensions = imageSize(previewPath);
+      checkAspect(previewDimensions, wallpaper?.aspect, "Preview", id);
+      if (!previewDimensions || previewDimensions.width !== 1600 || previewDimensions.height !== 900) {
+        fail("[" + id + "] Preview must be exactly 1600x900; found " + (previewDimensions ? previewDimensions.width + "x" + previewDimensions.height : "invalid image") + ".");
+      }
     }
     if (masterPath) {
+      if (/\\.svg$/i.test(masterPath)) fail("[" + id + "] Master must be raster PNG/JPG, not SVG.");
       const dimensions = imageSize(masterPath);
       if (!dimensions) {
         fail("[" + id + "] Master must be a valid PNG or dimensioned SVG.");
@@ -167,12 +185,13 @@ if (!Array.isArray(catalog.wallpapers)) {
           fail("[" + id + "] Declared resolution does not match actual master dimensions.");
         }
         checkAspect(dimensions, wallpaper?.aspect, "Master", id);
+        if (dimensions.width !== 3840 || dimensions.height !== 2160) {
+          fail("[" + id + "] Master must be exactly 3840x2160; found " + dimensions.width + "x" + dimensions.height + ".");
+        }
       }
     }
 
-    if (!wallpaper?.sourceUrl || !wallpaper?.creator || !wallpaper?.license) {
-      warn("[" + id + "] Provenance fields incomplete.");
-    }
+
   }
 }
 
