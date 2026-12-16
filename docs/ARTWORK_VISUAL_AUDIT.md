@@ -1,47 +1,41 @@
-# Premium Wallpaper Visual Audit
+# Artwork Visual Audit — Quality Refresh
 
 Date: 2026-12-16
 Branch: quality-refresh/strict-artwork-gate
 
-## Scope and method
+## Purpose
+Record actual visual inspection separately from pixel dimensions. A 3840x2160 PNG is not automatically a premium wallpaper.
 
-This is a source/catalog and visual spot-check, not a claim that all 55 files have been individually approved.
+## Sample reviewed
+The first five catalog masters were fetched from this branch and visually inspected:
 
-- Catalog contains 55 wallpaper records.
-- Each record currently points to a `sourceVector` SVG; `sourceImage` is absent from all 55 records.
-- The repository contains 55 PNG files under `downloads/masters/` and 55 generated JPG previews.
-- Four master PNGs were fetched from the branch, their PNG headers were checked, and their visuals were inspected: dds-023, dds-032, dds-047, and dds-052.
-- All four sampled masters are 3840x2160, but native dimensions alone do not establish premium visual quality.
+| ID | Title | Declared master size | Visual review |
+|---|---|---:|---|
+| dds-001 | Obsidian Aurora | 3840x2160 | REJECT — basic geometric/vector composition; insufficient visual depth and detail |
+| dds-002 | Liquid Gold — Obsidian Flow | 3840x2160 | REJECT — simple ribbon/line motif; not premium photographic or richly rendered artwork |
+| dds-003 | Emerald Monolith Hall | 3840x2160 | REJECT — sparse abstract geometric illustration; weak architectural realism/detail |
+| dds-004 | Teal Dreamwood | 3840x2160 | REJECT — simple skyline/bar illustration; does not meet premium nature-art direction |
+| dds-005 | Neon Rain District | 3840x2160 | REJECT — basic block skyline and line accents; lacks convincing city depth, lighting, and atmosphere |
 
-## Sample visual findings
+## Evidence and limitations
+- Repository tree contains 55 PNG files under downloads/masters and 55 JPG files under assets/previews/generated.
+- Catalog declares 3840x2160 masters and 1600x900 previews.
+- File counts and declared dimensions do not establish visual quality or prove original native-resolution artwork.
+- Five examples above were visually rejected despite the declared 4K dimensions.
+- This is a sample audit only; the remaining 50 masters have not yet been visually reviewed.
 
-| ID | Catalog title | File checked | Dimensions | Visual assessment |
-|---|---|---|---:|---|
-| dds-023 | Misty Nordic Fjord at Blue Hour | downloads/masters/dds-023-misty-nordic-fjord-at-blue-hour.png | 3840x2160 | Flat geometric vector scene; lacks photographic detail, depth and atmospheric texture expected of a premium landscape wallpaper. |
-| dds-032 | Tokyo Midnight Light Trails | downloads/masters/dds-032-tokyo-midnight-light-trails.png | 3840x2160 | Sparse block skyline and repeated simple marks; composition feels like a placeholder illustration rather than a finished cityscape. |
-| dds-047 | Dark Fantasy Cathedral Silhouette | downloads/masters/dds-047-dark-fantasy-cathedral-silhouette.png | 3840x2160 | Basic silhouette and geometric mountain forms; insufficient architectural detail, lighting and visual richness. |
-| dds-052 | Lion of the Ember Dunes | downloads/masters/dds-052-lion-of-the-ember-dunes.png | 3840x2160 | Cartoon/vector lion icon rather than a premium wildlife scene; fails the intended creative lion wallpaper direction. |
+## Acceptance standard for replacement artwork
+1. Distinctive composition with a clear focal subject.
+2. High visual detail, convincing lighting/materials, and depth appropriate to the category.
+3. Desktop-friendly negative space; no text, logos, watermarks, or UI.
+4. Distinct concepts; no near-duplicate palette, layout, or subject.
+5. Real 16:9 source with verified pixel dimensions of at least 3840x2160.
+6. Preview generated from the approved master at exactly 1600x900.
+7. Visual review recorded only after inspecting the actual image.
+8. Keep old assets until replacements pass review and site QA passes.
 
-## Decision
-
-- The four sampled masters PASS the pixel-dimension check.
-- The four sampled masters FAIL the premium visual-quality review.
-- No visual approval is granted to these samples.
-- Do not describe the 55-image collection as premium or visually approved based on dimensions or file counts.
-- Do not replace the collection with upscaled low-resolution generated previews.
-
-## Required production standard
-
-For each replacement wallpaper:
-
-1. Create an original, distinct composition with a clear subject and strong art direction.
-2. Prefer detailed cinematic photography, high-end 3D, or intentionally polished digital art; avoid generic flat SVG/icon compositions unless the category specifically calls for minimal vector art.
-3. Keep desktop icon-safe negative space where the composition allows.
-4. Deliver a genuine 3840x2160 source master and a separately rendered 1600x900 preview.
-5. Review the actual image at fit-to-screen and 100% crop for artifacts, repetition, anatomy, lighting, sharpness and composition.
-6. Record a distinct concept key, source path, reviewer, and concise review notes only after inspection.
-7. Reject failures; do not auto-approve on dimensions alone.
-
-## Current status
-
-This report documents the inspected sample and the quality gap. It does not change the public catalog, replace assets, run CI, or deploy the site.
+## Next work
+- Visually audit the remaining 50 existing masters.
+- Produce replacement artwork in small reviewable batches, starting with high-impact categories.
+- Upload approved binary assets, update catalog references, render previews, then run the combined validator and browser QA workflow.
+- Do not merge or deploy until all required checks pass.
