@@ -23,7 +23,7 @@ const output = async (source, destination, format, width, height) => {
 };
 for (const item of catalog.wallpapers) {
   const source = item.sourceImage;
-  if (!source || !/\.(png|jpe?g|webp)$/i.test(source)) {
+  if (!source || !/\.(png|jpe?g)$/i.test(source)) {
     throw new Error("Missing approved raster sourceImage for " + item.id + ": " + source);
   }
   const name = item.id + "-" + slug(item.title);
