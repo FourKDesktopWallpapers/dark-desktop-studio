@@ -51,3 +51,15 @@ The first five catalog masters were fetched from this branch and visually inspec
 | dds-010 | Eclipse and Corona Solar Rings | 3840x2160 | REJECT — minimal abstract orbital illustration; does not deliver a detailed solar/celestial scene |
 
 Total reviewed: 10 of 55. Total rejected: 10 of 10 reviewed. Remaining 45 not yet visually reviewed.
+
+## Third sample batch — visually inspected
+
+| ID | Title | Declared master size | Visual review |
+|---|---|---:|---|
+| dds-011 | Matte Carbon Fiber and Titanium | 3840x2160 | REJECT — generic abstract polygon with orbital rings; no convincing carbon-fiber/titanium material texture or product-grade detail |
+| dds-012 | Single-Stem Botanical in Darkness | 3840x2160 | REJECT — flat stylized leaf vector; lacks botanical realism, fine leaf structure, and photographic lighting |
+| dds-013 | Anodized Aluminum and Brushed Obsidian | 3840x2160 | REJECT — near-identical composition to dds-011; duplicate concept/layout and insufficient material realism |
+| dds-014 | OLED Ink Drop Dispersion | 3840x2160 | REJECT — near-identical orbital polygon composition to dds-011/013; does not depict convincing fluid/ink dispersion |
+| dds-015 | Minimalist Laser-Etched Circuitry | 3840x2160 | REJECT — simple glowing sphere and line motif; not a detailed circuit-board macro or premium technology scene |
+
+Total reviewed: 15 of 55. Total rejected: 15 of 15 reviewed. Remaining 40 not yet visually reviewed.
