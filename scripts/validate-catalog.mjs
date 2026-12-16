@@ -177,7 +177,7 @@ if (!Array.isArray(catalog.wallpapers)) {
       if (/\\.svg$/i.test(masterPath)) fail("[" + id + "] Master must be raster PNG/JPG, not SVG.");
       const dimensions = imageSize(masterPath);
       if (!dimensions) {
-        fail("[" + id + "] Master must be a valid PNG or dimensioned SVG.");
+        fail("[" + id + "] Master must be a valid PNG or JPEG raster image.");
       } else {
         const declared = wallpaper?.resolution?.match(/^(\d{3,5})x(\d{3,5})$/);
         if (declared &&
