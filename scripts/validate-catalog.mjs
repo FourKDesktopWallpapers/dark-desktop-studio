@@ -114,6 +114,7 @@ if (!Array.isArray(catalog.wallpapers)) {
   const ids = new Set();
   const titles = new Set();
   const categories = new Set((catalog.categories || []).filter(name => name !== "All"));
+  const uniquenessKeys = new Set();
 
   for (const [index, wallpaper] of catalog.wallpapers.entries()) {
     const id = wallpaper?.id || "row " + (index + 1);
@@ -152,13 +153,26 @@ if (!Array.isArray(catalog.wallpapers)) {
 
 
     const sourceImage = localFile(wallpaper?.sourceImage, "sourceImage", id);
-    if (sourceImage && /\.svg$/i.test(sourceImage)) {
-      fail("[" + id + "] sourceImage must be a raster image, not SVG.");
+    if (sourceImage) {
+      if (/\.svg$/i.test(sourceImage)) {
+        fail("[" + id + "] sourceImage must be a raster image, not SVG.");
+      } else {
+        const sourceDimensions = imageSize(sourceImage);
+        if (!sourceDimensions || sourceDimensions.width < 3840 || sourceDimensions.height < 2160) {
+          fail("[" + id + "] sourceImage must be a decodable raster at least 3840x2160; found " + (sourceDimensions ? sourceDimensions.width + "x" + sourceDimensions.height : "invalid image") + ".");
+        } else if (Math.abs(sourceDimensions.width / sourceDimensions.height - 16 / 9) > 0.005) {
+          fail("[" + id + "] sourceImage must use a 16:9 composition.");
+        }
+      }
     }
     const review = wallpaper?.qualityReview;
     if (review?.status !== "approved" || !review?.reviewer || !review?.notes || !review?.uniquenessKey) {
       fail("[" + id + "] Explicit approved visual review and unique concept key are required.");
     }
+    if (review?.uniquenessKey && uniquenessKeys.has(review.uniquenessKey)) {
+      fail("[" + id + "] Duplicate qualityReview.uniquenessKey: " + review.uniquenessKey);
+    }
+    if (review?.uniquenessKey) uniquenessKeys.add(review.uniquenessKey);
     if (!wallpaper?.sourceUrl || !wallpaper?.creator || !wallpaper?.license) {
       fail("[" + id + "] sourceUrl, creator and license provenance are required.");
     }
