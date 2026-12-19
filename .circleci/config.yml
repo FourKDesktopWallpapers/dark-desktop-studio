@@ -1,0 +1,17 @@
+version: 2.1
+
+jobs:
+  validate-wallpaper-catalog:
+    docker:
+      - image: cimg/node:20.18
+    working_directory: ~/project
+    steps:
+      - checkout
+      - run:
+          name: Validate wallpaper catalog and local image assets
+          command: node scripts/validate-catalog.mjs
+
+workflows:
+  wallpaper-validation:
+    jobs:
+      - validate-wallpaper-catalog
